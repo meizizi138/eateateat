@@ -1,4 +1,4 @@
-import {ORIGIN,recommend,assess,routeUrl,amapSearch,escapeHtml as e} from './logic.mjs';
+import {ORIGIN,recommend,assess,routeUrl,amapSearch,escapeHtml as e} from './logic.js';
 const $=s=>document.querySelector(s);let data,restaurants=[],allResults=[],activeTab='all',savedOnly=false,limit=12,currentDetail=null;
 let favorites=new Set();try{favorites=new Set(JSON.parse(localStorage.getItem('shiquan:favorites')||'[]'));}catch{}
 let applied={people:2,minutes:60,priceMin:100,priceMax:150,categories:[],requireTable:false};
