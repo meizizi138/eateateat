@@ -1,0 +1,7509 @@
+{
+  "origin": {
+    "lng": 118.7956,
+    "lat": 32.0569,
+    "name": "东南大学四牌楼校区南门"
+  },
+  "coordinates": {
+    "AM0001": {
+      "longitude": 118.779783,
+      "latitude": 32.029251,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0002": {
+      "longitude": 118.761711,
+      "latitude": 32.08229,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0003": {
+      "longitude": 118.777301,
+      "latitude": 32.070904,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0004": {
+      "longitude": 118.810517,
+      "latitude": 32.012421,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0005": {
+      "longitude": 118.824816,
+      "latitude": 32.072746,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0006": {
+      "longitude": 118.78027,
+      "latitude": 32.03746,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0007": {
+      "longitude": 118.815866,
+      "latitude": 32.072066,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0008": {
+      "longitude": 118.808119,
+      "latitude": 32.010082,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0009": {
+      "longitude": 118.787515,
+      "latitude": 32.028671,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0010": {
+      "longitude": 118.769973,
+      "latitude": 32.008798,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0011": {
+      "longitude": 118.745838,
+      "latitude": 32.028012,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0012": {
+      "longitude": 118.772193,
+      "latitude": 32.035584,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0013": {
+      "longitude": 118.804904,
+      "latitude": 32.027859,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0014": {
+      "longitude": 118.76045,
+      "latitude": 32.026591,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0015": {
+      "longitude": 118.755088,
+      "latitude": 32.018132,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0016": {
+      "longitude": 118.780328,
+      "latitude": 32.030101,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0017": {
+      "longitude": 118.809444,
+      "latitude": 32.011199,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0018": {
+      "longitude": 118.80417,
+      "latitude": 32.045701,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0019": {
+      "longitude": 118.761286,
+      "latitude": 32.030353,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0020": {
+      "longitude": 118.759785,
+      "latitude": 32.029561,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0021": {
+      "longitude": 118.741212,
+      "latitude": 32.028671,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0022": {
+      "longitude": 118.787033,
+      "latitude": 32.053195,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0023": {
+      "longitude": 118.771915,
+      "latitude": 32.021644,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0024": {
+      "longitude": 118.771228,
+      "latitude": 32.039822,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0025": {
+      "longitude": 118.743556,
+      "latitude": 32.052114,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0026": {
+      "longitude": 118.778048,
+      "latitude": 32.025535,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0027": {
+      "longitude": 118.810563,
+      "latitude": 32.036898,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0028": {
+      "longitude": 118.760026,
+      "latitude": 32.030758,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0029": {
+      "longitude": 118.781902,
+      "latitude": 32.034036,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0030": {
+      "longitude": 118.793861,
+      "latitude": 32.053136,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0031": {
+      "longitude": 118.786999,
+      "latitude": 32.060249,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0032": {
+      "longitude": 118.7817,
+      "latitude": 32.0139,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0033": {
+      "longitude": 118.810893,
+      "latitude": 32.057838,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0034": {
+      "longitude": 118.766602,
+      "latitude": 32.030112,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0035": {
+      "longitude": 118.782467,
+      "latitude": 32.014032,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0036": {
+      "longitude": 118.751743,
+      "latitude": 32.041455,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0037": {
+      "longitude": 118.767132,
+      "latitude": 32.078553,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0038": {
+      "longitude": 118.748657,
+      "latitude": 32.030723,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0039": {
+      "longitude": 118.793834,
+      "latitude": 32.012579,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0040": {
+      "longitude": 118.774268,
+      "latitude": 32.005333,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0041": {
+      "longitude": 118.822484,
+      "latitude": 32.024073,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0042": {
+      "longitude": 118.818667,
+      "latitude": 32.070112,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0043": {
+      "longitude": 118.753201,
+      "latitude": 32.018985,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0044": {
+      "longitude": 118.788521,
+      "latitude": 32.036973,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0045": {
+      "longitude": 118.788482,
+      "latitude": 32.036799,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0046": {
+      "longitude": 118.780701,
+      "latitude": 32.019202,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0047": {
+      "longitude": 118.771387,
+      "latitude": 32.036437,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0048": {
+      "longitude": 118.807341,
+      "latitude": 32.028597,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0049": {
+      "longitude": 118.78979,
+      "latitude": 32.045986,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0050": {
+      "longitude": 118.806882,
+      "latitude": 32.028691,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0051": {
+      "longitude": 118.788649,
+      "latitude": 32.037649,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0052": {
+      "longitude": 118.789839,
+      "latitude": 32.045991,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0053": {
+      "longitude": 118.744862,
+      "latitude": 32.082088,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0054": {
+      "longitude": 118.789872,
+      "latitude": 32.045971,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0055": {
+      "longitude": 118.753491,
+      "latitude": 32.028738,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0056": {
+      "longitude": 118.761218,
+      "latitude": 32.082542,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0057": {
+      "longitude": 118.780976,
+      "latitude": 32.01921,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0058": {
+      "longitude": 118.754021,
+      "latitude": 32.018605,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0059": {
+      "longitude": 118.753936,
+      "latitude": 32.028523,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0060": {
+      "longitude": 118.754073,
+      "latitude": 32.027725,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0061": {
+      "longitude": 118.780931,
+      "latitude": 32.037518,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0062": {
+      "longitude": 118.752217,
+      "latitude": 32.019751,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0063": {
+      "longitude": 118.762798,
+      "latitude": 32.019888,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0064": {
+      "longitude": 118.736147,
+      "latitude": 32.010597,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0065": {
+      "longitude": 118.798914,
+      "latitude": 32.036152,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0066": {
+      "longitude": 118.735958,
+      "latitude": 32.054077,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0067": {
+      "longitude": 118.772412,
+      "latitude": 32.064268,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0068": {
+      "longitude": 118.754283,
+      "latitude": 32.028585,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0069": {
+      "longitude": 118.79047,
+      "latitude": 32.045844,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0070": {
+      "longitude": 118.808454,
+      "latitude": 32.045695,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0071": {
+      "longitude": 118.77252,
+      "latitude": 32.054886,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0072": {
+      "longitude": 118.735332,
+      "latitude": 32.029314,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0073": {
+      "longitude": 118.742713,
+      "latitude": 32.054184,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0074": {
+      "longitude": 118.778933,
+      "latitude": 32.083029,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0075": {
+      "longitude": 118.736471,
+      "latitude": 32.054329,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0076": {
+      "longitude": 118.781685,
+      "latitude": 32.036879,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0077": {
+      "longitude": 118.778319,
+      "latitude": 32.019236,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0078": {
+      "longitude": 118.754558,
+      "latitude": 32.018388,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0079": {
+      "longitude": 118.781757,
+      "latitude": 32.037017,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0080": {
+      "longitude": 118.736473,
+      "latitude": 32.054119,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0081": {
+      "longitude": 118.781702,
+      "latitude": 32.027493,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0082": {
+      "longitude": 118.772088,
+      "latitude": 32.053701,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0083": {
+      "longitude": 118.760412,
+      "latitude": 32.027127,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0084": {
+      "longitude": 118.769064,
+      "latitude": 32.018918,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0085": {
+      "longitude": 118.790919,
+      "latitude": 32.046283,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0086": {
+      "longitude": 118.763135,
+      "latitude": 32.026652,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0087": {
+      "longitude": 118.77067,
+      "latitude": 32.062365,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0088": {
+      "longitude": 118.790922,
+      "latitude": 32.046286,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0089": {
+      "longitude": 118.772985,
+      "latitude": 32.055066,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0090": {
+      "longitude": 118.75484,
+      "latitude": 32.018257,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0091": {
+      "longitude": 118.788064,
+      "latitude": 32.02958,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0092": {
+      "longitude": 118.797245,
+      "latitude": 32.038656,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0093": {
+      "longitude": 118.768984,
+      "latitude": 32.072429,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0094": {
+      "longitude": 118.755137,
+      "latitude": 32.027952,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0095": {
+      "longitude": 118.787014,
+      "latitude": 32.055718,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0096": {
+      "longitude": 118.798223,
+      "latitude": 32.047841,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0097": {
+      "longitude": 118.798118,
+      "latitude": 32.04786,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0098": {
+      "longitude": 118.778838,
+      "latitude": 32.017409,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0099": {
+      "longitude": 118.778414,
+      "latitude": 32.053654,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0100": {
+      "longitude": 118.782208,
+      "latitude": 32.081519,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0101": {
+      "longitude": 118.742121,
+      "latitude": 32.080889,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0102": {
+      "longitude": 118.773024,
+      "latitude": 32.07401,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0103": {
+      "longitude": 118.742245,
+      "latitude": 32.083351,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0104": {
+      "longitude": 118.743557,
+      "latitude": 32.007969,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0105": {
+      "longitude": 118.743918,
+      "latitude": 32.057065,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0106": {
+      "longitude": 118.782381,
+      "latitude": 32.082656,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0107": {
+      "longitude": 118.809371,
+      "latitude": 32.010747,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0108": {
+      "longitude": 118.781991,
+      "latitude": 32.017659,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0109": {
+      "longitude": 118.76456,
+      "latitude": 32.054863,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0110": {
+      "longitude": 118.786589,
+      "latitude": 32.046744,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0111": {
+      "longitude": 118.764346,
+      "latitude": 32.009009,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0112": {
+      "longitude": 118.809307,
+      "latitude": 32.011099,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0113": {
+      "longitude": 118.800516,
+      "latitude": 32.036253,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0114": {
+      "longitude": 118.797993,
+      "latitude": 32.055841,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0115": {
+      "longitude": 118.845613,
+      "latitude": 32.028565,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0116": {
+      "longitude": 118.791008,
+      "latitude": 32.047547,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0117": {
+      "longitude": 118.736743,
+      "latitude": 32.062185,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0118": {
+      "longitude": 118.75224,
+      "latitude": 32.021319,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0119": {
+      "longitude": 118.778191,
+      "latitude": 32.029874,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0120": {
+      "longitude": 118.764243,
+      "latitude": 32.008494,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0121": {
+      "longitude": 118.782322,
+      "latitude": 32.044559,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0122": {
+      "longitude": 118.813427,
+      "latitude": 32.020121,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0123": {
+      "longitude": 118.773841,
+      "latitude": 32.055756,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0124": {
+      "longitude": 118.787363,
+      "latitude": 32.039154,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0125": {
+      "longitude": 118.771976,
+      "latitude": 32.025524,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0126": {
+      "longitude": 118.813452,
+      "latitude": 32.02654,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0127": {
+      "longitude": 118.75144,
+      "latitude": 32.057267,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0128": {
+      "longitude": 118.778175,
+      "latitude": 32.052875,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0129": {
+      "longitude": 118.742208,
+      "latitude": 32.084156,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0130": {
+      "longitude": 118.761738,
+      "latitude": 32.048628,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0131": {
+      "longitude": 118.754223,
+      "latitude": 32.088563,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0132": {
+      "longitude": 118.823295,
+      "latitude": 32.025762,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0133": {
+      "longitude": 118.823232,
+      "latitude": 32.025777,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0134": {
+      "longitude": 118.760807,
+      "latitude": 32.030519,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0135": {
+      "longitude": 118.777853,
+      "latitude": 32.070978,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0136": {
+      "longitude": 118.823153,
+      "latitude": 32.025782,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0137": {
+      "longitude": 118.798887,
+      "latitude": 32.039623,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0138": {
+      "longitude": 118.786703,
+      "latitude": 32.01194,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0139": {
+      "longitude": 118.823527,
+      "latitude": 32.0255,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0140": {
+      "longitude": 118.777057,
+      "latitude": 32.017671,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0141": {
+      "longitude": 118.760311,
+      "latitude": 32.030449,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0142": {
+      "longitude": 118.760964,
+      "latitude": 32.079307,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0143": {
+      "longitude": 118.803983,
+      "latitude": 32.026756,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0144": {
+      "longitude": 118.761859,
+      "latitude": 32.04315,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0145": {
+      "longitude": 118.818326,
+      "latitude": 32.070938,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0146": {
+      "longitude": 118.758875,
+      "latitude": 32.026925,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0147": {
+      "longitude": 118.783363,
+      "latitude": 32.072757,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0148": {
+      "longitude": 118.758646,
+      "latitude": 32.028438,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0149": {
+      "longitude": 118.731993,
+      "latitude": 32.020356,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0150": {
+      "longitude": 118.778741,
+      "latitude": 32.061306,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0151": {
+      "longitude": 118.801219,
+      "latitude": 32.010967,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0152": {
+      "longitude": 118.777575,
+      "latitude": 32.070943,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0153": {
+      "longitude": 118.755547,
+      "latitude": 32.017025,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0154": {
+      "longitude": 118.780325,
+      "latitude": 32.034083,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0155": {
+      "longitude": 118.822696,
+      "latitude": 32.025811,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0156": {
+      "longitude": 118.788687,
+      "latitude": 32.052027,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0157": {
+      "longitude": 118.786005,
+      "latitude": 32.017355,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0158": {
+      "longitude": 118.801237,
+      "latitude": 32.011307,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0159": {
+      "longitude": 118.794426,
+      "latitude": 32.03721,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0160": {
+      "longitude": 118.756641,
+      "latitude": 32.019019,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0161": {
+      "longitude": 118.756307,
+      "latitude": 32.029287,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0162": {
+      "longitude": 118.769587,
+      "latitude": 32.043116,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0163": {
+      "longitude": 118.731753,
+      "latitude": 32.05349,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0164": {
+      "longitude": 118.778202,
+      "latitude": 32.066763,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0165": {
+      "longitude": 118.762306,
+      "latitude": 32.040153,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0166": {
+      "longitude": 118.803822,
+      "latitude": 32.047741,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0167": {
+      "longitude": 118.736162,
+      "latitude": 32.058071,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0168": {
+      "longitude": 118.767312,
+      "latitude": 32.080872,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0169": {
+      "longitude": 118.821172,
+      "latitude": 32.044992,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0170": {
+      "longitude": 118.733458,
+      "latitude": 32.042856,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0171": {
+      "longitude": 118.765266,
+      "latitude": 32.079917,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0172": {
+      "longitude": 118.774398,
+      "latitude": 32.056953,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0173": {
+      "longitude": 118.797071,
+      "latitude": 32.024584,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0174": {
+      "longitude": 118.809127,
+      "latitude": 32.013051,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0175": {
+      "longitude": 118.775195,
+      "latitude": 32.018777,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0176": {
+      "longitude": 118.751825,
+      "latitude": 32.058541,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0177": {
+      "longitude": 118.764845,
+      "latitude": 32.039805,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0178": {
+      "longitude": 118.774442,
+      "latitude": 32.057295,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0179": {
+      "longitude": 118.790587,
+      "latitude": 32.0135,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0180": {
+      "longitude": 118.817712,
+      "latitude": 32.067467,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0181": {
+      "longitude": 118.820427,
+      "latitude": 32.045047,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0182": {
+      "longitude": 118.797533,
+      "latitude": 32.053389,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0183": {
+      "longitude": 118.805672,
+      "latitude": 32.013752,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0184": {
+      "longitude": 118.730547,
+      "latitude": 32.020089,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0185": {
+      "longitude": 118.760688,
+      "latitude": 32.031792,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0186": {
+      "longitude": 118.747522,
+      "latitude": 32.030683,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0187": {
+      "longitude": 118.753504,
+      "latitude": 32.04101,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0188": {
+      "longitude": 118.747653,
+      "latitude": 32.030638,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0189": {
+      "longitude": 118.794366,
+      "latitude": 32.052957,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0190": {
+      "longitude": 118.808151,
+      "latitude": 32.031973,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0191": {
+      "longitude": 118.793237,
+      "latitude": 32.009219,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0192": {
+      "longitude": 118.811864,
+      "latitude": 32.034681,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0193": {
+      "longitude": 118.752599,
+      "latitude": 32.059235,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0194": {
+      "longitude": 118.789971,
+      "latitude": 32.095174,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0195": {
+      "longitude": 118.758234,
+      "latitude": 32.043158,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0196": {
+      "longitude": 118.753428,
+      "latitude": 32.041279,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0197": {
+      "longitude": 118.811447,
+      "latitude": 32.029898,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0198": {
+      "longitude": 118.757568,
+      "latitude": 32.020913,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0199": {
+      "longitude": 118.784322,
+      "latitude": 32.080268,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0200": {
+      "longitude": 118.812386,
+      "latitude": 32.013115,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0201": {
+      "longitude": 118.77365,
+      "latitude": 32.031816,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0202": {
+      "longitude": 118.774418,
+      "latitude": 32.060641,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0203": {
+      "longitude": 118.751225,
+      "latitude": 32.059175,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0204": {
+      "longitude": 118.770849,
+      "latitude": 32.023529,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0205": {
+      "longitude": 118.752838,
+      "latitude": 32.041484,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0206": {
+      "longitude": 118.793535,
+      "latitude": 32.05276,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0207": {
+      "longitude": 118.735937,
+      "latitude": 32.068434,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0208": {
+      "longitude": 118.803286,
+      "latitude": 32.040232,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0209": {
+      "longitude": 118.775271,
+      "latitude": 32.007291,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0210": {
+      "longitude": 118.796482,
+      "latitude": 32.095338,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0211": {
+      "longitude": 118.736123,
+      "latitude": 32.068432,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0212": {
+      "longitude": 118.79611,
+      "latitude": 32.095238,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0213": {
+      "longitude": 118.740341,
+      "latitude": 32.074109,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0214": {
+      "longitude": 118.752559,
+      "latitude": 32.041652,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0215": {
+      "longitude": 118.752559,
+      "latitude": 32.041656,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0216": {
+      "longitude": 118.782519,
+      "latitude": 32.086846,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0217": {
+      "longitude": 118.748504,
+      "latitude": 32.030742,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0218": {
+      "longitude": 118.73614,
+      "latitude": 32.014616,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0219": {
+      "longitude": 118.756526,
+      "latitude": 32.013669,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0220": {
+      "longitude": 118.776994,
+      "latitude": 32.067991,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0221": {
+      "longitude": 118.747801,
+      "latitude": 32.031535,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0222": {
+      "longitude": 118.793737,
+      "latitude": 32.012618,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0223": {
+      "longitude": 118.738773,
+      "latitude": 32.058661,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0224": {
+      "longitude": 118.755128,
+      "latitude": 32.032458,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0225": {
+      "longitude": 118.747615,
+      "latitude": 32.022856,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0226": {
+      "longitude": 118.822358,
+      "latitude": 32.014418,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0227": {
+      "longitude": 118.813022,
+      "latitude": 32.032567,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0228": {
+      "longitude": 118.813268,
+      "latitude": 32.032445,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0229": {
+      "longitude": 118.75811,
+      "latitude": 32.075751,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0230": {
+      "longitude": 118.778526,
+      "latitude": 32.024004,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0231": {
+      "longitude": 118.754935,
+      "latitude": 32.041902,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0232": {
+      "longitude": 118.73518,
+      "latitude": 32.069181,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0233": {
+      "longitude": 118.78021,
+      "latitude": 32.004802,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0234": {
+      "longitude": 118.753983,
+      "latitude": 32.015192,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0235": {
+      "longitude": 118.777033,
+      "latitude": 32.017752,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0236": {
+      "longitude": 118.79474,
+      "latitude": 32.023484,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0237": {
+      "longitude": 118.772653,
+      "latitude": 32.022792,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0238": {
+      "longitude": 118.741878,
+      "latitude": 32.058906,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0239": {
+      "longitude": 118.813377,
+      "latitude": 32.073345,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0240": {
+      "longitude": 118.793812,
+      "latitude": 32.006406,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0241": {
+      "longitude": 118.823227,
+      "latitude": 32.024226,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0242": {
+      "longitude": 118.810284,
+      "latitude": 32.012611,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0243": {
+      "longitude": 118.741463,
+      "latitude": 32.081167,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0244": {
+      "longitude": 118.799679,
+      "latitude": 32.096356,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0245": {
+      "longitude": 118.820661,
+      "latitude": 32.068173,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0246": {
+      "longitude": 118.840602,
+      "latitude": 32.037411,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0247": {
+      "longitude": 118.764243,
+      "latitude": 32.069417,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0248": {
+      "longitude": 118.775829,
+      "latitude": 32.023965,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0249": {
+      "longitude": 118.828299,
+      "latitude": 32.024096,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0250": {
+      "longitude": 118.82267,
+      "latitude": 32.025789,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0251": {
+      "longitude": 118.766381,
+      "latitude": 32.068826,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0252": {
+      "longitude": 118.748431,
+      "latitude": 32.015041,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0253": {
+      "longitude": 118.788923,
+      "latitude": 32.054084,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0254": {
+      "longitude": 118.792786,
+      "latitude": 32.050848,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0255": {
+      "longitude": 118.741473,
+      "latitude": 32.079188,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0256": {
+      "longitude": 118.741477,
+      "latitude": 32.079209,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0257": {
+      "longitude": 118.787339,
+      "latitude": 32.056278,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0258": {
+      "longitude": 118.789121,
+      "latitude": 32.052215,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0259": {
+      "longitude": 118.748519,
+      "latitude": 32.016158,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0260": {
+      "longitude": 118.798843,
+      "latitude": 32.049916,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0261": {
+      "longitude": 118.771293,
+      "latitude": 32.073844,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0262": {
+      "longitude": 118.822884,
+      "latitude": 32.044819,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0263": {
+      "longitude": 118.792096,
+      "latitude": 32.049368,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0264": {
+      "longitude": 118.840567,
+      "latitude": 32.040001,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0265": {
+      "longitude": 118.845071,
+      "latitude": 32.018218,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0266": {
+      "longitude": 118.832225,
+      "latitude": 32.081432,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0267": {
+      "longitude": 118.788696,
+      "latitude": 32.049969,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0268": {
+      "longitude": 118.770731,
+      "latitude": 32.000926,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0269": {
+      "longitude": 118.840671,
+      "latitude": 32.037635,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0270": {
+      "longitude": 118.784471,
+      "latitude": 32.048092,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0271": {
+      "longitude": 118.775574,
+      "latitude": 32.070166,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0272": {
+      "longitude": 118.792968,
+      "latitude": 32.035111,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0273": {
+      "longitude": 118.775049,
+      "latitude": 32.07079,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0274": {
+      "longitude": 118.804009,
+      "latitude": 32.032225,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0275": {
+      "longitude": 118.770918,
+      "latitude": 32.036908,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0276": {
+      "longitude": 118.806918,
+      "latitude": 32.028099,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0277": {
+      "longitude": 118.770915,
+      "latitude": 32.019107,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0278": {
+      "longitude": 118.743805,
+      "latitude": 32.027934,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0279": {
+      "longitude": 118.743788,
+      "latitude": 32.027949,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0280": {
+      "longitude": 118.770945,
+      "latitude": 32.019219,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0281": {
+      "longitude": 118.771274,
+      "latitude": 32.064052,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0282": {
+      "longitude": 118.771171,
+      "latitude": 32.01938,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0283": {
+      "longitude": 118.771478,
+      "latitude": 32.054688,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0284": {
+      "longitude": 118.779413,
+      "latitude": 32.02778,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0285": {
+      "longitude": 118.771336,
+      "latitude": 32.036464,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0286": {
+      "longitude": 118.807448,
+      "latitude": 32.009428,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0287": {
+      "longitude": 118.771521,
+      "latitude": 32.054456,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0288": {
+      "longitude": 118.780665,
+      "latitude": 32.03652,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0289": {
+      "longitude": 118.789877,
+      "latitude": 32.045962,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0290": {
+      "longitude": 118.806934,
+      "latitude": 32.027249,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0291": {
+      "longitude": 118.771544,
+      "latitude": 32.073605,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0292": {
+      "longitude": 118.797714,
+      "latitude": 32.027239,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0293": {
+      "longitude": 118.797668,
+      "latitude": 32.036247,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0294": {
+      "longitude": 118.753411,
+      "latitude": 32.028741,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0295": {
+      "longitude": 118.807479,
+      "latitude": 32.028719,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0296": {
+      "longitude": 118.771366,
+      "latitude": 32.073775,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0297": {
+      "longitude": 118.753775,
+      "latitude": 32.028575,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0298": {
+      "longitude": 118.788759,
+      "latitude": 32.037883,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0299": {
+      "longitude": 118.75406,
+      "latitude": 32.027773,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0300": {
+      "longitude": 118.770269,
+      "latitude": 32.064708,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0301": {
+      "longitude": 118.735872,
+      "latitude": 32.037596,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0302": {
+      "longitude": 118.771148,
+      "latitude": 32.073983,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0303": {
+      "longitude": 118.788317,
+      "latitude": 32.036178,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0304": {
+      "longitude": 118.806252,
+      "latitude": 32.009222,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0305": {
+      "longitude": 118.780461,
+      "latitude": 32.091956,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0306": {
+      "longitude": 118.744473,
+      "latitude": 32.055954,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0307": {
+      "longitude": 118.771089,
+      "latitude": 32.07404,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0308": {
+      "longitude": 118.742848,
+      "latitude": 32.0824,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0309": {
+      "longitude": 118.797592,
+      "latitude": 32.035951,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0310": {
+      "longitude": 118.752164,
+      "latitude": 32.090108,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0311": {
+      "longitude": 118.742619,
+      "latitude": 32.05507,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0312": {
+      "longitude": 118.743272,
+      "latitude": 32.092007,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0313": {
+      "longitude": 118.754119,
+      "latitude": 32.028734,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0314": {
+      "longitude": 118.763072,
+      "latitude": 32.081216,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0315": {
+      "longitude": 118.789613,
+      "latitude": 32.011082,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0316": {
+      "longitude": 118.745447,
+      "latitude": 32.046124,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0317": {
+      "longitude": 118.752017,
+      "latitude": 32.019909,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0318": {
+      "longitude": 118.832795,
+      "latitude": 32.037748,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0319": {
+      "longitude": 118.798158,
+      "latitude": 32.038294,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0320": {
+      "longitude": 118.736401,
+      "latitude": 32.054438,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0321": {
+      "longitude": 118.789275,
+      "latitude": 32.047332,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0322": {
+      "longitude": 118.752138,
+      "latitude": 32.08984,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0323": {
+      "longitude": 118.780851,
+      "latitude": 32.035821,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0324": {
+      "longitude": 118.787589,
+      "latitude": 32.028678,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0325": {
+      "longitude": 118.752022,
+      "latitude": 32.089828,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0326": {
+      "longitude": 118.816273,
+      "latitude": 32.071583,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0327": {
+      "longitude": 118.73334,
+      "latitude": 32.055374,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0328": {
+      "longitude": 118.753912,
+      "latitude": 32.011259,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0329": {
+      "longitude": 118.778228,
+      "latitude": 32.028109,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0330": {
+      "longitude": 118.789498,
+      "latitude": 32.092496,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0331": {
+      "longitude": 118.778223,
+      "latitude": 32.02848,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0332": {
+      "longitude": 118.778574,
+      "latitude": 32.038055,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0333": {
+      "longitude": 118.823907,
+      "latitude": 32.038321,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0334": {
+      "longitude": 118.751194,
+      "latitude": 32.028597,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0335": {
+      "longitude": 118.763155,
+      "latitude": 32.044669,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0336": {
+      "longitude": 118.778807,
+      "latitude": 32.053661,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0337": {
+      "longitude": 118.789794,
+      "latitude": 32.047554,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0338": {
+      "longitude": 118.790849,
+      "latitude": 32.045339,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0339": {
+      "longitude": 118.742005,
+      "latitude": 32.05536,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0340": {
+      "longitude": 118.771223,
+      "latitude": 32.062276,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0341": {
+      "longitude": 118.772925,
+      "latitude": 32.072412,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0342": {
+      "longitude": 118.764099,
+      "latitude": 32.054901,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0343": {
+      "longitude": 118.770293,
+      "latitude": 32.0623,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0344": {
+      "longitude": 118.791005,
+      "latitude": 32.046584,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0345": {
+      "longitude": 118.755128,
+      "latitude": 32.028274,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0346": {
+      "longitude": 118.778195,
+      "latitude": 32.083052,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0347": {
+      "longitude": 118.782065,
+      "latitude": 32.037677,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0348": {
+      "longitude": 118.789377,
+      "latitude": 32.047852,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0349": {
+      "longitude": 118.770417,
+      "latitude": 32.074823,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0350": {
+      "longitude": 118.788085,
+      "latitude": 32.029725,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0351": {
+      "longitude": 118.790163,
+      "latitude": 32.035385,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0352": {
+      "longitude": 118.735497,
+      "latitude": 32.02985,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0353": {
+      "longitude": 118.763341,
+      "latitude": 32.04447,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0354": {
+      "longitude": 118.786965,
+      "latitude": 32.055884,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0355": {
+      "longitude": 118.772439,
+      "latitude": 32.044462,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0356": {
+      "longitude": 118.786668,
+      "latitude": 32.05483,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0357": {
+      "longitude": 118.840798,
+      "latitude": 32.037685,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0358": {
+      "longitude": 118.746059,
+      "latitude": 32.055996,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0359": {
+      "longitude": 118.796977,
+      "latitude": 32.038816,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0360": {
+      "longitude": 118.755032,
+      "latitude": 32.089909,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0361": {
+      "longitude": 118.778448,
+      "latitude": 32.053447,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0362": {
+      "longitude": 118.763352,
+      "latitude": 32.053296,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0363": {
+      "longitude": 118.761044,
+      "latitude": 32.080116,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0364": {
+      "longitude": 118.764285,
+      "latitude": 32.00924,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0365": {
+      "longitude": 118.78655,
+      "latitude": 32.054858,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0366": {
+      "longitude": 118.787382,
+      "latitude": 32.011603,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0367": {
+      "longitude": 118.823603,
+      "latitude": 32.038763,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0368": {
+      "longitude": 118.736709,
+      "latitude": 32.062437,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0369": {
+      "longitude": 118.787408,
+      "latitude": 32.053345,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0370": {
+      "longitude": 118.742068,
+      "latitude": 32.056408,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0371": {
+      "longitude": 118.755482,
+      "latitude": 32.090469,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0372": {
+      "longitude": 118.763644,
+      "latitude": 32.008343,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0373": {
+      "longitude": 118.752123,
+      "latitude": 32.021083,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0374": {
+      "longitude": 118.817048,
+      "latitude": 32.070973,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0375": {
+      "longitude": 118.822951,
+      "latitude": 32.044602,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0376": {
+      "longitude": 118.742908,
+      "latitude": 32.016955,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0377": {
+      "longitude": 118.789108,
+      "latitude": 32.016739,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0378": {
+      "longitude": 118.764186,
+      "latitude": 32.080688,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0379": {
+      "longitude": 118.845563,
+      "latitude": 32.028646,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0380": {
+      "longitude": 118.777381,
+      "latitude": 32.018482,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0381": {
+      "longitude": 118.777872,
+      "latitude": 32.029443,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0382": {
+      "longitude": 118.791248,
+      "latitude": 32.047307,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0383": {
+      "longitude": 118.778471,
+      "latitude": 32.07106,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0384": {
+      "longitude": 118.764746,
+      "latitude": 32.054696,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0385": {
+      "longitude": 118.759396,
+      "latitude": 32.027173,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0386": {
+      "longitude": 118.763309,
+      "latitude": 32.052909,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0387": {
+      "longitude": 118.781049,
+      "latitude": 32.039194,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0388": {
+      "longitude": 118.768199,
+      "latitude": 32.072959,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0389": {
+      "longitude": 118.742029,
+      "latitude": 32.065707,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0390": {
+      "longitude": 118.800805,
+      "latitude": 32.04634,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0391": {
+      "longitude": 118.737425,
+      "latitude": 32.083325,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0392": {
+      "longitude": 118.773245,
+      "latitude": 32.026459,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0393": {
+      "longitude": 118.82227,
+      "latitude": 32.045191,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0394": {
+      "longitude": 118.759238,
+      "latitude": 32.027209,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0395": {
+      "longitude": 118.84579,
+      "latitude": 32.01973,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0396": {
+      "longitude": 118.773611,
+      "latitude": 32.035875,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0397": {
+      "longitude": 118.804105,
+      "latitude": 32.045569,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0398": {
+      "longitude": 118.778183,
+      "latitude": 32.05303,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0399": {
+      "longitude": 118.73737,
+      "latitude": 32.029521,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0400": {
+      "longitude": 118.771803,
+      "latitude": 32.043558,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0401": {
+      "longitude": 118.743194,
+      "latitude": 32.039453,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0402": {
+      "longitude": 118.799003,
+      "latitude": 32.030401,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0403": {
+      "longitude": 118.773083,
+      "latitude": 32.038851,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0404": {
+      "longitude": 118.732376,
+      "latitude": 32.020267,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0405": {
+      "longitude": 118.737096,
+      "latitude": 32.029848,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0406": {
+      "longitude": 118.743693,
+      "latitude": 32.039559,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0407": {
+      "longitude": 118.791467,
+      "latitude": 32.047511,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0408": {
+      "longitude": 118.809578,
+      "latitude": 32.011405,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0409": {
+      "longitude": 118.782454,
+      "latitude": 32.017431,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0410": {
+      "longitude": 118.791655,
+      "latitude": 32.047381,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0411": {
+      "longitude": 118.773565,
+      "latitude": 32.03856,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0412": {
+      "longitude": 118.840659,
+      "latitude": 32.038844,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0413": {
+      "longitude": 118.737908,
+      "latitude": 32.083168,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0414": {
+      "longitude": 118.774189,
+      "latitude": 32.054636,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0415": {
+      "longitude": 118.795139,
+      "latitude": 32.047273,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0416": {
+      "longitude": 118.736695,
+      "latitude": 32.030336,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0417": {
+      "longitude": 118.75625,
+      "latitude": 32.018942,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0418": {
+      "longitude": 118.77211,
+      "latitude": 32.021594,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0419": {
+      "longitude": 118.786095,
+      "latitude": 32.065249,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0420": {
+      "longitude": 118.790962,
+      "latitude": 32.070786,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0421": {
+      "longitude": 118.736701,
+      "latitude": 32.030378,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0422": {
+      "longitude": 118.783032,
+      "latitude": 32.083053,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0423": {
+      "longitude": 118.777969,
+      "latitude": 32.066212,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0424": {
+      "longitude": 118.74533,
+      "latitude": 32.012582,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0425": {
+      "longitude": 118.73214,
+      "latitude": 32.020509,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0426": {
+      "longitude": 118.771283,
+      "latitude": 32.039854,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0427": {
+      "longitude": 118.732385,
+      "latitude": 32.020823,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0428": {
+      "longitude": 118.736925,
+      "latitude": 32.030375,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0429": {
+      "longitude": 118.758578,
+      "latitude": 32.027951,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0430": {
+      "longitude": 118.761078,
+      "latitude": 32.039801,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0431": {
+      "longitude": 118.822215,
+      "latitude": 32.038715,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0432": {
+      "longitude": 118.774443,
+      "latitude": 32.036734,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0433": {
+      "longitude": 118.786053,
+      "latitude": 32.065537,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0434": {
+      "longitude": 118.782103,
+      "latitude": 32.030382,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0435": {
+      "longitude": 118.761977,
+      "latitude": 32.042996,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0436": {
+      "longitude": 118.813425,
+      "latitude": 32.079925,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0437": {
+      "longitude": 118.756567,
+      "latitude": 32.010047,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0438": {
+      "longitude": 118.801044,
+      "latitude": 32.011576,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0439": {
+      "longitude": 118.810121,
+      "latitude": 32.035547,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0440": {
+      "longitude": 118.818426,
+      "latitude": 32.07079,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0441": {
+      "longitude": 118.786955,
+      "latitude": 32.061465,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0442": {
+      "longitude": 118.810574,
+      "latitude": 32.037584,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0443": {
+      "longitude": 118.752788,
+      "latitude": 32.085096,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0444": {
+      "longitude": 118.771691,
+      "latitude": 32.02495,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0445": {
+      "longitude": 118.800447,
+      "latitude": 32.01235,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0446": {
+      "longitude": 118.799023,
+      "latitude": 32.04002,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0447": {
+      "longitude": 118.782389,
+      "latitude": 32.025503,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0448": {
+      "longitude": 118.762024,
+      "latitude": 32.042776,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0449": {
+      "longitude": 118.737032,
+      "latitude": 32.030746,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0450": {
+      "longitude": 118.742953,
+      "latitude": 32.087849,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0451": {
+      "longitude": 118.756174,
+      "latitude": 32.083939,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0452": {
+      "longitude": 118.783891,
+      "latitude": 32.019529,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0453": {
+      "longitude": 118.769175,
+      "latitude": 32.043025,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0454": {
+      "longitude": 118.783828,
+      "latitude": 32.082954,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0455": {
+      "longitude": 118.765944,
+      "latitude": 32.055573,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0456": {
+      "longitude": 118.808247,
+      "latitude": 32.013226,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0457": {
+      "longitude": 118.798545,
+      "latitude": 32.054572,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0458": {
+      "longitude": 118.781334,
+      "latitude": 32.024772,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0459": {
+      "longitude": 118.760129,
+      "latitude": 32.031035,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0460": {
+      "longitude": 118.801212,
+      "latitude": 32.03908,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0461": {
+      "longitude": 118.735487,
+      "latitude": 32.067427,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0462": {
+      "longitude": 118.764415,
+      "latitude": 32.057777,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0463": {
+      "longitude": 118.786538,
+      "latitude": 32.02523,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0464": {
+      "longitude": 118.732849,
+      "latitude": 32.043009,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0465": {
+      "longitude": 118.764113,
+      "latitude": 32.067037,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0466": {
+      "longitude": 118.733429,
+      "latitude": 32.015721,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0467": {
+      "longitude": 118.757881,
+      "latitude": 32.02716,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0468": {
+      "longitude": 118.781198,
+      "latitude": 32.013507,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0469": {
+      "longitude": 118.801414,
+      "latitude": 32.039249,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0470": {
+      "longitude": 118.772715,
+      "latitude": 32.085377,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0471": {
+      "longitude": 118.750113,
+      "latitude": 32.034242,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0472": {
+      "longitude": 118.773593,
+      "latitude": 32.024967,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0473": {
+      "longitude": 118.766305,
+      "latitude": 32.073891,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0474": {
+      "longitude": 118.754953,
+      "latitude": 32.033611,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0475": {
+      "longitude": 118.784528,
+      "latitude": 32.072749,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0476": {
+      "longitude": 118.736531,
+      "latitude": 32.0586,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0477": {
+      "longitude": 118.818797,
+      "latitude": 32.069978,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0478": {
+      "longitude": 118.783543,
+      "latitude": 32.021474,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0479": {
+      "longitude": 118.743425,
+      "latitude": 32.042117,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0480": {
+      "longitude": 118.845503,
+      "latitude": 32.022289,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0481": {
+      "longitude": 118.762427,
+      "latitude": 32.042072,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0482": {
+      "longitude": 118.738385,
+      "latitude": 32.012719,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0483": {
+      "longitude": 118.76767,
+      "latitude": 32.079185,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0484": {
+      "longitude": 118.741897,
+      "latitude": 32.058595,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0485": {
+      "longitude": 118.730613,
+      "latitude": 32.053465,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0486": {
+      "longitude": 118.784404,
+      "latitude": 32.080724,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0487": {
+      "longitude": 118.75199,
+      "latitude": 32.059029,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0488": {
+      "longitude": 118.797731,
+      "latitude": 32.053187,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0489": {
+      "longitude": 118.813642,
+      "latitude": 32.031622,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0490": {
+      "longitude": 118.734504,
+      "latitude": 32.014156,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0491": {
+      "longitude": 118.762272,
+      "latitude": 32.077174,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0492": {
+      "longitude": 118.756556,
+      "latitude": 32.039939,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0493": {
+      "longitude": 118.784297,
+      "latitude": 32.071581,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0494": {
+      "longitude": 118.744574,
+      "latitude": 32.023205,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0495": {
+      "longitude": 118.736513,
+      "latitude": 32.059841,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0496": {
+      "longitude": 118.75335,
+      "latitude": 32.059613,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0497": {
+      "longitude": 118.817204,
+      "latitude": 32.032714,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0498": {
+      "longitude": 118.793535,
+      "latitude": 32.05283,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0499": {
+      "longitude": 118.810893,
+      "latitude": 32.057988,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0500": {
+      "longitude": 118.757427,
+      "latitude": 32.075409,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0501": {
+      "longitude": 118.732805,
+      "latitude": 32.041934,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0502": {
+      "longitude": 118.756608,
+      "latitude": 32.03374,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0503": {
+      "longitude": 118.788228,
+      "latitude": 32.01442,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0504": {
+      "longitude": 118.755844,
+      "latitude": 32.042226,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0505": {
+      "longitude": 118.731085,
+      "latitude": 32.042953,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0506": {
+      "longitude": 118.766956,
+      "latitude": 32.029637,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0507": {
+      "longitude": 118.756267,
+      "latitude": 32.01359,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0508": {
+      "longitude": 118.787977,
+      "latitude": 32.032458,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0509": {
+      "longitude": 118.736134,
+      "latitude": 32.068447,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0510": {
+      "longitude": 118.757117,
+      "latitude": 32.066964,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0511": {
+      "longitude": 118.751583,
+      "latitude": 32.041458,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0512": {
+      "longitude": 118.812064,
+      "latitude": 32.011736,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0513": {
+      "longitude": 118.812241,
+      "latitude": 32.006642,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0514": {
+      "longitude": 118.748125,
+      "latitude": 32.033825,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0515": {
+      "longitude": 118.818009,
+      "latitude": 32.023452,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0516": {
+      "longitude": 118.79597,
+      "latitude": 32.061662,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0517": {
+      "longitude": 118.818012,
+      "latitude": 32.023465,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0518": {
+      "longitude": 118.763053,
+      "latitude": 32.077717,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0519": {
+      "longitude": 118.730843,
+      "latitude": 32.042647,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0520": {
+      "longitude": 118.740456,
+      "latitude": 32.07474,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0521": {
+      "longitude": 118.773048,
+      "latitude": 32.02365,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0522": {
+      "longitude": 118.795447,
+      "latitude": 32.051909,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0523": {
+      "longitude": 118.767886,
+      "latitude": 32.073235,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0524": {
+      "longitude": 118.730265,
+      "latitude": 32.043006,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0525": {
+      "longitude": 118.749829,
+      "latitude": 32.018059,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0526": {
+      "longitude": 118.793132,
+      "latitude": 32.052315,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0527": {
+      "longitude": 118.781566,
+      "latitude": 32.032874,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0528": {
+      "longitude": 118.757482,
+      "latitude": 32.042652,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0529": {
+      "longitude": 118.830888,
+      "latitude": 32.023371,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0530": {
+      "longitude": 118.744404,
+      "latitude": 32.040888,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0531": {
+      "longitude": 118.802139,
+      "latitude": 32.022044,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0532": {
+      "longitude": 118.772796,
+      "latitude": 32.086094,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0533": {
+      "longitude": 118.793929,
+      "latitude": 32.025023,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0534": {
+      "longitude": 118.788942,
+      "latitude": 32.033133,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0535": {
+      "longitude": 118.781646,
+      "latitude": 32.03301,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0536": {
+      "longitude": 118.819067,
+      "latitude": 32.068528,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0537": {
+      "longitude": 118.805653,
+      "latitude": 32.013881,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0538": {
+      "longitude": 118.813173,
+      "latitude": 32.073292,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0539": {
+      "longitude": 118.730362,
+      "latitude": 32.042524,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0540": {
+      "longitude": 118.819174,
+      "latitude": 32.071198,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0541": {
+      "longitude": 118.777223,
+      "latitude": 32.014795,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0542": {
+      "longitude": 118.798871,
+      "latitude": 32.033328,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0543": {
+      "longitude": 118.813309,
+      "latitude": 32.073535,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0544": {
+      "longitude": 118.813336,
+      "latitude": 32.073528,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0545": {
+      "longitude": 118.768102,
+      "latitude": 32.068817,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0546": {
+      "longitude": 118.813364,
+      "latitude": 32.073547,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0547": {
+      "longitude": 118.729625,
+      "latitude": 32.042975,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0548": {
+      "longitude": 118.7901,
+      "latitude": 32.053963,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0549": {
+      "longitude": 118.740437,
+      "latitude": 32.014653,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0550": {
+      "longitude": 118.795403,
+      "latitude": 32.051325,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0551": {
+      "longitude": 118.8242,
+      "latitude": 32.078555,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0552": {
+      "longitude": 118.793108,
+      "latitude": 32.051666,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0553": {
+      "longitude": 118.736176,
+      "latitude": 32.058431,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0554": {
+      "longitude": 118.813677,
+      "latitude": 32.073401,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0555": {
+      "longitude": 118.793275,
+      "latitude": 32.051575,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0556": {
+      "longitude": 118.768512,
+      "latitude": 32.065726,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0557": {
+      "longitude": 118.789653,
+      "latitude": 32.054048,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0558": {
+      "longitude": 118.823895,
+      "latitude": 32.078723,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0559": {
+      "longitude": 118.785184,
+      "latitude": 32.08682,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0560": {
+      "longitude": 118.741014,
+      "latitude": 32.078492,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0561": {
+      "longitude": 118.761811,
+      "latitude": 32.04314,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0562": {
+      "longitude": 118.795321,
+      "latitude": 32.050609,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0563": {
+      "longitude": 118.776332,
+      "latitude": 32.01448,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0564": {
+      "longitude": 118.792873,
+      "latitude": 32.050934,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0565": {
+      "longitude": 118.820878,
+      "latitude": 32.069576,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0566": {
+      "longitude": 118.850785,
+      "latitude": 32.01795,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0567": {
+      "longitude": 118.819692,
+      "latitude": 32.069099,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0568": {
+      "longitude": 118.787318,
+      "latitude": 32.056521,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0569": {
+      "longitude": 118.82264,
+      "latitude": 32.071023,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0570": {
+      "longitude": 118.792704,
+      "latitude": 32.049964,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0571": {
+      "longitude": 118.823158,
+      "latitude": 32.071496,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0572": {
+      "longitude": 118.821162,
+      "latitude": 32.047787,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0573": {
+      "longitude": 118.818708,
+      "latitude": 32.070211,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0574": {
+      "longitude": 118.799589,
+      "latitude": 32.096349,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0575": {
+      "longitude": 118.743382,
+      "latitude": 32.081291,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0576": {
+      "longitude": 118.839016,
+      "latitude": 32.099067,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0577": {
+      "longitude": 118.838627,
+      "latitude": 32.01839,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0578": {
+      "longitude": 118.808903,
+      "latitude": 32.07185,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0579": {
+      "longitude": 118.842988,
+      "latitude": 32.004397,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0580": {
+      "longitude": 118.791175,
+      "latitude": 32.048175,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0581": {
+      "longitude": 118.843169,
+      "latitude": 32.004309,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0582": {
+      "longitude": 118.786302,
+      "latitude": 32.049912,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0583": {
+      "longitude": 118.800732,
+      "latitude": 32.046565,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0584": {
+      "longitude": 118.789211,
+      "latitude": 32.046949,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0585": {
+      "longitude": 118.800581,
+      "latitude": 32.046109,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0586": {
+      "longitude": 118.784775,
+      "latitude": 32.044775,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0587": {
+      "longitude": 118.778833,
+      "latitude": 32.041748,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0588": {
+      "longitude": 118.784454,
+      "latitude": 32.037683,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0589": {
+      "longitude": 118.780013,
+      "latitude": 32.046179,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0590": {
+      "longitude": 118.788713,
+      "latitude": 32.036989,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0591": {
+      "longitude": 118.78856,
+      "latitude": 32.036971,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0592": {
+      "longitude": 118.744479,
+      "latitude": 32.082168,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0593": {
+      "longitude": 118.735325,
+      "latitude": 32.009625,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0594": {
+      "longitude": 118.788345,
+      "latitude": 32.037021,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0595": {
+      "longitude": 118.771512,
+      "latitude": 32.054644,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0596": {
+      "longitude": 118.789125,
+      "latitude": 32.019575,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0597": {
+      "longitude": 118.771342,
+      "latitude": 32.036453,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0598": {
+      "longitude": 118.779899,
+      "latitude": 32.045369,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0599": {
+      "longitude": 118.753452,
+      "latitude": 32.028689,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0600": {
+      "longitude": 118.788507,
+      "latitude": 32.037677,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0601": {
+      "longitude": 118.747612,
+      "latitude": 32.010829,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0602": {
+      "longitude": 118.788611,
+      "latitude": 32.010997,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0603": {
+      "longitude": 118.764049,
+      "latitude": 32.008232,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0604": {
+      "longitude": 118.786175,
+      "latitude": 32.027125,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0605": {
+      "longitude": 118.747388,
+      "latitude": 32.010703,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0606": {
+      "longitude": 118.822101,
+      "latitude": 32.024451,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0607": {
+      "longitude": 118.744063,
+      "latitude": 32.027943,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0608": {
+      "longitude": 118.735139,
+      "latitude": 32.009948,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0609": {
+      "longitude": 118.74423,
+      "latitude": 32.019005,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0610": {
+      "longitude": 118.770624,
+      "latitude": 32.072992,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0611": {
+      "longitude": 118.780653,
+      "latitude": 32.036707,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0612": {
+      "longitude": 118.744536,
+      "latitude": 32.019473,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0613": {
+      "longitude": 118.779797,
+      "latitude": 32.036191,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0614": {
+      "longitude": 118.753901,
+      "latitude": 32.028356,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0615": {
+      "longitude": 118.796952,
+      "latitude": 32.045973,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0616": {
+      "longitude": 118.752254,
+      "latitude": 32.045305,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0617": {
+      "longitude": 118.814789,
+      "latitude": 32.046165,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0618": {
+      "longitude": 118.74341,
+      "latitude": 32.020049,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0619": {
+      "longitude": 118.779237,
+      "latitude": 32.037994,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0620": {
+      "longitude": 118.742791,
+      "latitude": 32.028755,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0621": {
+      "longitude": 118.780164,
+      "latitude": 32.080717,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0622": {
+      "longitude": 118.744289,
+      "latitude": 32.029281,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0623": {
+      "longitude": 118.797508,
+      "latitude": 32.035762,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0624": {
+      "longitude": 118.743373,
+      "latitude": 32.029319,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0625": {
+      "longitude": 118.742831,
+      "latitude": 32.020185,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0626": {
+      "longitude": 118.736196,
+      "latitude": 32.02926,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0627": {
+      "longitude": 118.763614,
+      "latitude": 32.019884,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0628": {
+      "longitude": 118.751045,
+      "latitude": 32.046552,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0629": {
+      "longitude": 118.743617,
+      "latitude": 32.029863,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0630": {
+      "longitude": 118.795997,
+      "latitude": 32.04505,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0631": {
+      "longitude": 118.753781,
+      "latitude": 32.092853,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0632": {
+      "longitude": 118.752343,
+      "latitude": 32.011975,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0633": {
+      "longitude": 118.736621,
+      "latitude": 32.029567,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0634": {
+      "longitude": 118.806573,
+      "latitude": 32.052942,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0635": {
+      "longitude": 118.769052,
+      "latitude": 32.092371,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0636": {
+      "longitude": 118.752067,
+      "latitude": 32.021031,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0637": {
+      "longitude": 118.75352,
+      "latitude": 32.043836,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0638": {
+      "longitude": 118.787044,
+      "latitude": 32.053545,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0639": {
+      "longitude": 118.786527,
+      "latitude": 32.046803,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0640": {
+      "longitude": 118.770057,
+      "latitude": 32.075131,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0641": {
+      "longitude": 118.827207,
+      "latitude": 32.035681,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0642": {
+      "longitude": 118.746717,
+      "latitude": 32.018413,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0643": {
+      "longitude": 118.778528,
+      "latitude": 32.066111,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0644": {
+      "longitude": 118.746808,
+      "latitude": 32.018227,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0645": {
+      "longitude": 118.735688,
+      "latitude": 32.06649,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0646": {
+      "longitude": 118.787241,
+      "latitude": 32.012108,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0647": {
+      "longitude": 118.824606,
+      "latitude": 32.079362,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0648": {
+      "longitude": 118.743666,
+      "latitude": 32.039691,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0649": {
+      "longitude": 118.744276,
+      "latitude": 32.084706,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0650": {
+      "longitude": 118.758819,
+      "latitude": 32.027385,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0651": {
+      "longitude": 118.742056,
+      "latitude": 32.061744,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0652": {
+      "longitude": 118.756245,
+      "latitude": 32.018264,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0653": {
+      "longitude": 118.801042,
+      "latitude": 32.011612,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0654": {
+      "longitude": 118.837262,
+      "latitude": 32.035726,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0655": {
+      "longitude": 118.84206,
+      "latitude": 32.039946,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0656": {
+      "longitude": 118.743631,
+      "latitude": 32.040098,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0657": {
+      "longitude": 118.804005,
+      "latitude": 32.034937,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0658": {
+      "longitude": 118.751864,
+      "latitude": 32.015856,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0659": {
+      "longitude": 118.77112,
+      "latitude": 32.02471,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0660": {
+      "longitude": 118.745476,
+      "latitude": 32.031113,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0661": {
+      "longitude": 118.772293,
+      "latitude": 32.087822,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0662": {
+      "longitude": 118.759585,
+      "latitude": 32.039906,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0663": {
+      "longitude": 118.737681,
+      "latitude": 32.070172,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0664": {
+      "longitude": 118.732902,
+      "latitude": 32.015816,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0665": {
+      "longitude": 118.736648,
+      "latitude": 32.051571,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0666": {
+      "longitude": 118.764349,
+      "latitude": 32.040211,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0667": {
+      "longitude": 118.813635,
+      "latitude": 32.031203,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0668": {
+      "longitude": 118.748815,
+      "latitude": 32.010557,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0669": {
+      "longitude": 118.835665,
+      "latitude": 32.040974,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0670": {
+      "longitude": 118.766656,
+      "latitude": 32.035299,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0671": {
+      "longitude": 118.803029,
+      "latitude": 32.02678,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0672": {
+      "longitude": 118.793777,
+      "latitude": 32.021825,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0673": {
+      "longitude": 118.812414,
+      "latitude": 32.006596,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0674": {
+      "longitude": 118.77065,
+      "latitude": 32.0416,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0675": {
+      "longitude": 118.752475,
+      "latitude": 32.041629,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0676": {
+      "longitude": 118.792634,
+      "latitude": 32.020897,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0677": {
+      "longitude": 118.774113,
+      "latitude": 32.00535,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0678": {
+      "longitude": 118.83445,
+      "latitude": 32.024392,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0679": {
+      "longitude": 118.772527,
+      "latitude": 32.087611,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0680": {
+      "longitude": 118.748791,
+      "latitude": 32.068414,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0681": {
+      "longitude": 118.794722,
+      "latitude": 32.05071,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0682": {
+      "longitude": 118.819847,
+      "latitude": 32.068478,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0683": {
+      "longitude": 118.763511,
+      "latitude": 32.052209,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0684": {
+      "longitude": 118.819851,
+      "latitude": 32.068774,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0685": {
+      "longitude": 118.813953,
+      "latitude": 32.067169,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0686": {
+      "longitude": 118.833854,
+      "latitude": 32.040523,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0687": {
+      "longitude": 118.845743,
+      "latitude": 32.019218,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0688": {
+      "longitude": 118.798029,
+      "latitude": 32.039942,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0689": {
+      "longitude": 118.780088,
+      "latitude": 32.02801,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0690": {
+      "longitude": 118.788959,
+      "latitude": 32.046068,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0691": {
+      "longitude": 118.779848,
+      "latitude": 32.028235,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0692": {
+      "longitude": 118.744317,
+      "latitude": 32.082172,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0693": {
+      "longitude": 118.779587,
+      "latitude": 32.028083,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0694": {
+      "longitude": 118.789504,
+      "latitude": 32.018867,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0695": {
+      "longitude": 118.744481,
+      "latitude": 32.064202,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0696": {
+      "longitude": 118.779772,
+      "latitude": 32.045567,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0697": {
+      "longitude": 118.815588,
+      "latitude": 32.045665,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0698": {
+      "longitude": 118.762195,
+      "latitude": 32.08247,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0699": {
+      "longitude": 118.815364,
+      "latitude": 32.072943,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0700": {
+      "longitude": 118.788411,
+      "latitude": 32.019277,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0701": {
+      "longitude": 118.753541,
+      "latitude": 32.02836,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0702": {
+      "longitude": 118.81532,
+      "latitude": 32.07305,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0703": {
+      "longitude": 118.752381,
+      "latitude": 32.019369,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0704": {
+      "longitude": 118.789759,
+      "latitude": 32.018813,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0705": {
+      "longitude": 118.753766,
+      "latitude": 32.018731,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0706": {
+      "longitude": 118.807471,
+      "latitude": 32.009419,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0707": {
+      "longitude": 118.734878,
+      "latitude": 32.055706,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0708": {
+      "longitude": 118.788384,
+      "latitude": 32.037496,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0709": {
+      "longitude": 118.780374,
+      "latitude": 32.064664,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0710": {
+      "longitude": 118.73583,
+      "latitude": 32.036646,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0711": {
+      "longitude": 118.798005,
+      "latitude": 32.027199,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0712": {
+      "longitude": 118.771681,
+      "latitude": 32.036425,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0713": {
+      "longitude": 118.797276,
+      "latitude": 32.046545,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0714": {
+      "longitude": 118.735769,
+      "latitude": 32.036484,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0715": {
+      "longitude": 118.753372,
+      "latitude": 32.028771,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0716": {
+      "longitude": 118.84268,
+      "latitude": 32.028852,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0717": {
+      "longitude": 118.743022,
+      "latitude": 32.082404,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0718": {
+      "longitude": 118.790054,
+      "latitude": 32.018765,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0719": {
+      "longitude": 118.752224,
+      "latitude": 32.08133,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0720": {
+      "longitude": 118.735027,
+      "latitude": 32.055986,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0721": {
+      "longitude": 118.781168,
+      "latitude": 32.019154,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0722": {
+      "longitude": 118.778997,
+      "latitude": 32.037535,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0723": {
+      "longitude": 118.778937,
+      "latitude": 32.037484,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0724": {
+      "longitude": 118.781095,
+      "latitude": 32.063577,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0725": {
+      "longitude": 118.796875,
+      "latitude": 32.027625,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0726": {
+      "longitude": 118.744825,
+      "latitude": 32.055775,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0727": {
+      "longitude": 118.77218,
+      "latitude": 32.072686,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0728": {
+      "longitude": 118.797557,
+      "latitude": 32.036016,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0729": {
+      "longitude": 118.808196,
+      "latitude": 32.045663,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0730": {
+      "longitude": 118.75415,
+      "latitude": 32.018556,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0731": {
+      "longitude": 118.79854,
+      "latitude": 32.027016,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0732": {
+      "longitude": 118.779545,
+      "latitude": 32.083062,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0733": {
+      "longitude": 118.76291,
+      "latitude": 32.019878,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0734": {
+      "longitude": 118.744368,
+      "latitude": 32.08314,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0735": {
+      "longitude": 118.754193,
+      "latitude": 32.028607,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0736": {
+      "longitude": 118.742832,
+      "latitude": 32.0287,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0737": {
+      "longitude": 118.787658,
+      "latitude": 32.037449,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0738": {
+      "longitude": 118.76974,
+      "latitude": 32.037713,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0739": {
+      "longitude": 118.772051,
+      "latitude": 32.036083,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0740": {
+      "longitude": 118.736445,
+      "latitude": 32.010413,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0741": {
+      "longitude": 118.742823,
+      "latitude": 32.028931,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0742": {
+      "longitude": 118.761222,
+      "latitude": 32.047193,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0743": {
+      "longitude": 118.796309,
+      "latitude": 32.045954,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0744": {
+      "longitude": 118.743416,
+      "latitude": 32.029363,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0745": {
+      "longitude": 118.844488,
+      "latitude": 32.02871,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0746": {
+      "longitude": 118.743436,
+      "latitude": 32.029389,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0747": {
+      "longitude": 118.787811,
+      "latitude": 32.03809,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0748": {
+      "longitude": 118.736745,
+      "latitude": 32.036747,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0749": {
+      "longitude": 118.814812,
+      "latitude": 32.092114,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0750": {
+      "longitude": 118.744347,
+      "latitude": 32.0295,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0751": {
+      "longitude": 118.742912,
+      "latitude": 32.029248,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0752": {
+      "longitude": 118.788733,
+      "latitude": 32.038529,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0753": {
+      "longitude": 118.744327,
+      "latitude": 32.08355,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0754": {
+      "longitude": 118.735434,
+      "latitude": 32.083555,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0755": {
+      "longitude": 118.778987,
+      "latitude": 32.05366,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0756": {
+      "longitude": 118.78029,
+      "latitude": 32.047584,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0757": {
+      "longitude": 118.787764,
+      "latitude": 32.038209,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0758": {
+      "longitude": 118.736908,
+      "latitude": 32.018995,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0759": {
+      "longitude": 118.743367,
+      "latitude": 32.029545,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0760": {
+      "longitude": 118.779205,
+      "latitude": 32.0385,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0761": {
+      "longitude": 118.78188,
+      "latitude": 32.046434,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0762": {
+      "longitude": 118.770794,
+      "latitude": 32.047659,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0763": {
+      "longitude": 118.770701,
+      "latitude": 32.062349,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0764": {
+      "longitude": 118.772713,
+      "latitude": 32.073858,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0765": {
+      "longitude": 118.815745,
+      "latitude": 32.026289,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0766": {
+      "longitude": 118.817095,
+      "latitude": 32.074451,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0767": {
+      "longitude": 118.7432,
+      "latitude": 32.017382,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0768": {
+      "longitude": 118.772245,
+      "latitude": 32.083404,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0769": {
+      "longitude": 118.743528,
+      "latitude": 32.029715,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0770": {
+      "longitude": 118.817652,
+      "latitude": 32.074144,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0771": {
+      "longitude": 118.797175,
+      "latitude": 32.092675,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0772": {
+      "longitude": 118.787661,
+      "latitude": 32.03554,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0773": {
+      "longitude": 118.751126,
+      "latitude": 32.019962,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0774": {
+      "longitude": 118.763022,
+      "latitude": 32.026352,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0775": {
+      "longitude": 118.773182,
+      "latitude": 32.072738,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0776": {
+      "longitude": 118.743576,
+      "latitude": 32.056865,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0777": {
+      "longitude": 118.787271,
+      "latitude": 32.011229,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0778": {
+      "longitude": 118.7779,
+      "latitude": 32.036241,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0779": {
+      "longitude": 118.779396,
+      "latitude": 32.065866,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0780": {
+      "longitude": 118.752742,
+      "latitude": 32.044063,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0781": {
+      "longitude": 118.742112,
+      "latitude": 32.056144,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0782": {
+      "longitude": 118.768718,
+      "latitude": 32.07267,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0783": {
+      "longitude": 118.772865,
+      "latitude": 32.074172,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0784": {
+      "longitude": 118.773323,
+      "latitude": 32.073025,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0785": {
+      "longitude": 118.762978,
+      "latitude": 32.029798,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0786": {
+      "longitude": 118.78223,
+      "latitude": 32.081383,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0787": {
+      "longitude": 118.778886,
+      "latitude": 32.01724,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0788": {
+      "longitude": 118.770534,
+      "latitude": 32.021005,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0789": {
+      "longitude": 118.823776,
+      "latitude": 32.038758,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0790": {
+      "longitude": 118.741642,
+      "latitude": 32.028493,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0791": {
+      "longitude": 118.781642,
+      "latitude": 32.02053,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0792": {
+      "longitude": 118.78156,
+      "latitude": 32.020598,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0793": {
+      "longitude": 118.779012,
+      "latitude": 32.017094,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0794": {
+      "longitude": 118.77891,
+      "latitude": 32.017129,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0795": {
+      "longitude": 118.806596,
+      "latitude": 32.052941,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0796": {
+      "longitude": 118.742796,
+      "latitude": 32.017137,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0797": {
+      "longitude": 118.741904,
+      "latitude": 32.062842,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0798": {
+      "longitude": 118.773268,
+      "latitude": 32.072081,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0799": {
+      "longitude": 118.732643,
+      "latitude": 32.081175,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0800": {
+      "longitude": 118.759704,
+      "latitude": 32.027072,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0801": {
+      "longitude": 118.7866,
+      "latitude": 32.063285,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0802": {
+      "longitude": 118.743635,
+      "latitude": 32.03015,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0803": {
+      "longitude": 118.77898,
+      "latitude": 32.017011,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0804": {
+      "longitude": 118.78216,
+      "latitude": 32.044839,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0805": {
+      "longitude": 118.770839,
+      "latitude": 32.034826,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0806": {
+      "longitude": 118.800143,
+      "latitude": 32.011207,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0807": {
+      "longitude": 118.800106,
+      "latitude": 32.047249,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0808": {
+      "longitude": 118.806933,
+      "latitude": 32.052819,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0809": {
+      "longitude": 118.781965,
+      "latitude": 32.020437,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0810": {
+      "longitude": 118.74428,
+      "latitude": 32.052791,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0811": {
+      "longitude": 118.75957,
+      "latitude": 32.027159,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0812": {
+      "longitude": 118.770778,
+      "latitude": 32.070778,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0813": {
+      "longitude": 118.777721,
+      "latitude": 32.035859,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0814": {
+      "longitude": 118.778229,
+      "latitude": 32.065674,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0815": {
+      "longitude": 118.770607,
+      "latitude": 32.061746,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0816": {
+      "longitude": 118.770647,
+      "latitude": 32.06174,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0817": {
+      "longitude": 118.743634,
+      "latitude": 32.030265,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0818": {
+      "longitude": 118.77246,
+      "latitude": 32.080082,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0819": {
+      "longitude": 118.800519,
+      "latitude": 32.019827,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0820": {
+      "longitude": 118.786403,
+      "latitude": 32.027347,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0821": {
+      "longitude": 118.809519,
+      "latitude": 32.010829,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0822": {
+      "longitude": 118.768514,
+      "latitude": 32.072065,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0823": {
+      "longitude": 118.782062,
+      "latitude": 32.017493,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0824": {
+      "longitude": 118.786464,
+      "latitude": 32.036105,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0825": {
+      "longitude": 118.733191,
+      "latitude": 32.080189,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0826": {
+      "longitude": 118.745119,
+      "latitude": 32.03918,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0827": {
+      "longitude": 118.772442,
+      "latitude": 32.061962,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0828": {
+      "longitude": 118.826357,
+      "latitude": 32.052922,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0829": {
+      "longitude": 118.735321,
+      "latitude": 32.030371,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0830": {
+      "longitude": 118.771736,
+      "latitude": 32.025694,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0831": {
+      "longitude": 118.764189,
+      "latitude": 32.008483,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0832": {
+      "longitude": 118.787226,
+      "latitude": 32.047888,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0833": {
+      "longitude": 118.797096,
+      "latitude": 32.034712,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0834": {
+      "longitude": 118.791225,
+      "latitude": 32.035475,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0835": {
+      "longitude": 118.786981,
+      "latitude": 32.047731,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0836": {
+      "longitude": 118.744066,
+      "latitude": 32.039438,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0837": {
+      "longitude": 118.845782,
+      "latitude": 32.019643,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0838": {
+      "longitude": 118.77109,
+      "latitude": 32.070515,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0839": {
+      "longitude": 118.800914,
+      "latitude": 32.046242,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0840": {
+      "longitude": 118.759079,
+      "latitude": 32.019343,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0841": {
+      "longitude": 118.759814,
+      "latitude": 32.083682,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0842": {
+      "longitude": 118.782452,
+      "latitude": 32.044602,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0843": {
+      "longitude": 118.754346,
+      "latitude": 32.075243,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0844": {
+      "longitude": 118.785992,
+      "latitude": 32.064021,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0845": {
+      "longitude": 118.795106,
+      "latitude": 32.045308,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0846": {
+      "longitude": 118.74382,
+      "latitude": 32.030597,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0847": {
+      "longitude": 118.74404,
+      "latitude": 32.039606,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0848": {
+      "longitude": 118.78264,
+      "latitude": 32.038373,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0849": {
+      "longitude": 118.815909,
+      "latitude": 32.02536,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0850": {
+      "longitude": 118.751436,
+      "latitude": 32.057295,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0851": {
+      "longitude": 118.75613,
+      "latitude": 32.091154,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0852": {
+      "longitude": 118.770858,
+      "latitude": 32.039665,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0853": {
+      "longitude": 118.790846,
+      "latitude": 32.03015,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0854": {
+      "longitude": 118.770669,
+      "latitude": 32.021667,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0855": {
+      "longitude": 118.770679,
+      "latitude": 32.021683,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0856": {
+      "longitude": 118.800913,
+      "latitude": 32.038103,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0857": {
+      "longitude": 118.746966,
+      "latitude": 32.017981,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0858": {
+      "longitude": 118.743839,
+      "latitude": 32.030761,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0859": {
+      "longitude": 118.756234,
+      "latitude": 32.090564,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0860": {
+      "longitude": 118.786361,
+      "latitude": 32.062364,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0861": {
+      "longitude": 118.744013,
+      "latitude": 32.03979,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0862": {
+      "longitude": 118.756253,
+      "latitude": 32.09057,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0863": {
+      "longitude": 118.840692,
+      "latitude": 32.039013,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0864": {
+      "longitude": 118.747236,
+      "latitude": 32.01074,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0865": {
+      "longitude": 118.797645,
+      "latitude": 32.039854,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0866": {
+      "longitude": 118.753708,
+      "latitude": 32.075813,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0867": {
+      "longitude": 118.755512,
+      "latitude": 32.017053,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0868": {
+      "longitude": 118.735428,
+      "latitude": 32.030872,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0869": {
+      "longitude": 118.783394,
+      "latitude": 32.072671,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0870": {
+      "longitude": 118.755588,
+      "latitude": 32.017072,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0871": {
+      "longitude": 118.816922,
+      "latitude": 32.066838,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0872": {
+      "longitude": 118.745154,
+      "latitude": 32.034176,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0873": {
+      "longitude": 118.743982,
+      "latitude": 32.039995,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0874": {
+      "longitude": 118.735347,
+      "latitude": 32.030999,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0875": {
+      "longitude": 118.770331,
+      "latitude": 32.070026,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0876": {
+      "longitude": 118.74363,
+      "latitude": 32.040024,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0877": {
+      "longitude": 118.817297,
+      "latitude": 32.043168,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0878": {
+      "longitude": 118.767425,
+      "latitude": 32.081682,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0879": {
+      "longitude": 118.760956,
+      "latitude": 32.021928,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0880": {
+      "longitude": 118.771661,
+      "latitude": 32.033984,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0881": {
+      "longitude": 118.749375,
+      "latitude": 32.0909,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0882": {
+      "longitude": 118.810542,
+      "latitude": 32.037715,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0883": {
+      "longitude": 118.823295,
+      "latitude": 32.03973,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0884": {
+      "longitude": 118.738515,
+      "latitude": 32.082964,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0885": {
+      "longitude": 118.740944,
+      "latitude": 32.044236,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0886": {
+      "longitude": 118.831422,
+      "latitude": 32.043703,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0887": {
+      "longitude": 118.788416,
+      "latitude": 32.060832,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0888": {
+      "longitude": 118.735216,
+      "latitude": 32.031206,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0889": {
+      "longitude": 118.756796,
+      "latitude": 32.009941,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0890": {
+      "longitude": 118.762091,
+      "latitude": 32.042778,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0891": {
+      "longitude": 118.745447,
+      "latitude": 32.033989,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0892": {
+      "longitude": 118.80928,
+      "latitude": 32.075607,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0893": {
+      "longitude": 118.796531,
+      "latitude": 32.053728,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0894": {
+      "longitude": 118.738248,
+      "latitude": 32.062229,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0895": {
+      "longitude": 118.774864,
+      "latitude": 32.046053,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0896": {
+      "longitude": 118.774781,
+      "latitude": 32.055693,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0897": {
+      "longitude": 118.756883,
+      "latitude": 32.010129,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0898": {
+      "longitude": 118.747704,
+      "latitude": 32.011027,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0899": {
+      "longitude": 118.743875,
+      "latitude": 32.033697,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0900": {
+      "longitude": 118.74464,
+      "latitude": 32.033741,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0901": {
+      "longitude": 118.786507,
+      "latitude": 32.061464,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0902": {
+      "longitude": 118.767379,
+      "latitude": 32.080762,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0903": {
+      "longitude": 118.75121,
+      "latitude": 32.03403,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0904": {
+      "longitude": 118.733399,
+      "latitude": 32.022072,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0905": {
+      "longitude": 118.74776,
+      "latitude": 32.017832,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0906": {
+      "longitude": 118.81387,
+      "latitude": 32.030899,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0907": {
+      "longitude": 118.754293,
+      "latitude": 32.076251,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0908": {
+      "longitude": 118.757004,
+      "latitude": 32.090522,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0909": {
+      "longitude": 118.765388,
+      "latitude": 32.038876,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0910": {
+      "longitude": 118.765305,
+      "latitude": 32.038979,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0911": {
+      "longitude": 118.784991,
+      "latitude": 32.081286,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0912": {
+      "longitude": 118.813979,
+      "latitude": 32.042957,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0913": {
+      "longitude": 118.765064,
+      "latitude": 32.039365,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0914": {
+      "longitude": 118.765136,
+      "latitude": 32.039297,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0915": {
+      "longitude": 118.766981,
+      "latitude": 32.028912,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0916": {
+      "longitude": 118.811975,
+      "latitude": 32.011025,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0917": {
+      "longitude": 118.8235,
+      "latitude": 32.024666,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0918": {
+      "longitude": 118.765,
+      "latitude": 32.039551,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0919": {
+      "longitude": 118.818775,
+      "latitude": 32.093725,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0920": {
+      "longitude": 118.732137,
+      "latitude": 32.01631,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0921": {
+      "longitude": 118.760274,
+      "latitude": 32.031312,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0922": {
+      "longitude": 118.765145,
+      "latitude": 32.039478,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0923": {
+      "longitude": 118.823481,
+      "latitude": 32.024546,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0924": {
+      "longitude": 118.833641,
+      "latitude": 32.024314,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0925": {
+      "longitude": 118.736724,
+      "latitude": 32.051565,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0926": {
+      "longitude": 118.73251,
+      "latitude": 32.04289,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0927": {
+      "longitude": 118.804438,
+      "latitude": 32.051894,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0928": {
+      "longitude": 118.778835,
+      "latitude": 32.087322,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0929": {
+      "longitude": 118.737381,
+      "latitude": 32.058249,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0930": {
+      "longitude": 118.738365,
+      "latitude": 32.088424,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0931": {
+      "longitude": 118.739483,
+      "latitude": 32.064596,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0932": {
+      "longitude": 118.778459,
+      "latitude": 32.04238,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0933": {
+      "longitude": 118.801271,
+      "latitude": 32.012677,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0934": {
+      "longitude": 118.819022,
+      "latitude": 32.093929,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0935": {
+      "longitude": 118.783176,
+      "latitude": 32.061162,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0936": {
+      "longitude": 118.81434,
+      "latitude": 32.031653,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0937": {
+      "longitude": 118.738103,
+      "latitude": 32.012917,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0938": {
+      "longitude": 118.764918,
+      "latitude": 32.006911,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0939": {
+      "longitude": 118.748623,
+      "latitude": 32.010604,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0940": {
+      "longitude": 118.736711,
+      "latitude": 32.076731,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0941": {
+      "longitude": 118.81406,
+      "latitude": 32.031669,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0942": {
+      "longitude": 118.793219,
+      "latitude": 32.019212,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0943": {
+      "longitude": 118.796011,
+      "latitude": 32.0227,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0944": {
+      "longitude": 118.757472,
+      "latitude": 32.089511,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0945": {
+      "longitude": 118.819523,
+      "latitude": 32.093786,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0946": {
+      "longitude": 118.797362,
+      "latitude": 32.053056,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0947": {
+      "longitude": 118.793983,
+      "latitude": 32.01233,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0948": {
+      "longitude": 118.735231,
+      "latitude": 32.068831,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0949": {
+      "longitude": 118.757679,
+      "latitude": 32.0897,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0950": {
+      "longitude": 118.820824,
+      "latitude": 32.045014,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0951": {
+      "longitude": 118.785128,
+      "latitude": 32.093684,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0952": {
+      "longitude": 118.801729,
+      "latitude": 32.012845,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0953": {
+      "longitude": 118.79302,
+      "latitude": 32.019572,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0954": {
+      "longitude": 118.811902,
+      "latitude": 32.007526,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0955": {
+      "longitude": 118.784305,
+      "latitude": 32.080387,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0956": {
+      "longitude": 118.819406,
+      "latitude": 32.094186,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0957": {
+      "longitude": 118.778566,
+      "latitude": 32.032149,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0958": {
+      "longitude": 118.820969,
+      "latitude": 32.044991,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0959": {
+      "longitude": 118.73037,
+      "latitude": 32.044071,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0960": {
+      "longitude": 118.754093,
+      "latitude": 32.077296,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0961": {
+      "longitude": 118.812005,
+      "latitude": 32.011179,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0962": {
+      "longitude": 118.831131,
+      "latitude": 32.02431,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0963": {
+      "longitude": 118.751242,
+      "latitude": 32.059197,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0964": {
+      "longitude": 118.802979,
+      "latitude": 32.026568,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0965": {
+      "longitude": 118.811389,
+      "latitude": 32.057473,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0966": {
+      "longitude": 118.754089,
+      "latitude": 32.077384,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0967": {
+      "longitude": 118.772944,
+      "latitude": 32.005829,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0968": {
+      "longitude": 118.820931,
+      "latitude": 32.083743,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0969": {
+      "longitude": 118.772872,
+      "latitude": 32.005748,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0970": {
+      "longitude": 118.753031,
+      "latitude": 32.041551,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0971": {
+      "longitude": 118.820775,
+      "latitude": 32.084075,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0972": {
+      "longitude": 118.786086,
+      "latitude": 32.060171,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0973": {
+      "longitude": 118.751363,
+      "latitude": 32.041374,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0974": {
+      "longitude": 118.812347,
+      "latitude": 32.006606,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0975": {
+      "longitude": 118.752032,
+      "latitude": 32.041526,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0976": {
+      "longitude": 118.73838,
+      "latitude": 32.076627,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0977": {
+      "longitude": 118.771494,
+      "latitude": 32.023828,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0978": {
+      "longitude": 118.754016,
+      "latitude": 32.077898,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0979": {
+      "longitude": 118.749934,
+      "latitude": 32.045981,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0980": {
+      "longitude": 118.749741,
+      "latitude": 32.065272,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0981": {
+      "longitude": 118.808147,
+      "latitude": 32.014052,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0982": {
+      "longitude": 118.787015,
+      "latitude": 32.032764,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0983": {
+      "longitude": 118.788174,
+      "latitude": 32.033091,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0984": {
+      "longitude": 118.795429,
+      "latitude": 32.051747,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0985": {
+      "longitude": 118.74103,
+      "latitude": 32.056325,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0986": {
+      "longitude": 118.744248,
+      "latitude": 32.07827,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0987": {
+      "longitude": 118.830143,
+      "latitude": 32.077185,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0988": {
+      "longitude": 118.811612,
+      "latitude": 32.033163,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0989": {
+      "longitude": 118.794408,
+      "latitude": 32.095406,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0990": {
+      "longitude": 118.750255,
+      "latitude": 32.063109,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0991": {
+      "longitude": 118.829436,
+      "latitude": 32.024155,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0992": {
+      "longitude": 118.812923,
+      "latitude": 32.032292,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0993": {
+      "longitude": 118.81294,
+      "latitude": 32.065988,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0994": {
+      "longitude": 118.782776,
+      "latitude": 32.083299,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0995": {
+      "longitude": 118.740266,
+      "latitude": 32.060877,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0996": {
+      "longitude": 118.832239,
+      "latitude": 32.02425,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0997": {
+      "longitude": 118.750317,
+      "latitude": 32.062894,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0998": {
+      "longitude": 118.741878,
+      "latitude": 32.058829,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM0999": {
+      "longitude": 118.784302,
+      "latitude": 32.014098,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1000": {
+      "longitude": 118.829265,
+      "latitude": 32.024155,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1001": {
+      "longitude": 118.83894,
+      "latitude": 32.03168,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1002": {
+      "longitude": 118.741234,
+      "latitude": 32.089074,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1003": {
+      "longitude": 118.813012,
+      "latitude": 32.0666,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1004": {
+      "longitude": 118.810783,
+      "latitude": 32.006271,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1005": {
+      "longitude": 118.840376,
+      "latitude": 32.043804,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1006": {
+      "longitude": 118.748363,
+      "latitude": 32.014772,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1007": {
+      "longitude": 118.776123,
+      "latitude": 32.004912,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1008": {
+      "longitude": 118.824623,
+      "latitude": 32.079049,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1009": {
+      "longitude": 118.768727,
+      "latitude": 32.066134,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1010": {
+      "longitude": 118.823107,
+      "latitude": 32.07887,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1011": {
+      "longitude": 118.766367,
+      "latitude": 32.068869,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1012": {
+      "longitude": 118.814254,
+      "latitude": 32.064159,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1013": {
+      "longitude": 118.789244,
+      "latitude": 32.053834,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1014": {
+      "longitude": 118.813956,
+      "latitude": 32.06609,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1015": {
+      "longitude": 118.810612,
+      "latitude": 32.005658,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1016": {
+      "longitude": 118.739923,
+      "latitude": 32.023762,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1017": {
+      "longitude": 118.850516,
+      "latitude": 32.027296,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1018": {
+      "longitude": 118.839934,
+      "latitude": 32.040086,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1019": {
+      "longitude": 118.820072,
+      "latitude": 32.068959,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1020": {
+      "longitude": 118.810485,
+      "latitude": 32.005462,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1021": {
+      "longitude": 118.81237,
+      "latitude": 32.068726,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1022": {
+      "longitude": 118.765604,
+      "latitude": 32.005209,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1023": {
+      "longitude": 118.820986,
+      "latitude": 32.069757,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1024": {
+      "longitude": 118.746359,
+      "latitude": 32.016402,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1025": {
+      "longitude": 118.764375,
+      "latitude": 32.013725,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1026": {
+      "longitude": 118.767007,
+      "latitude": 32.069365,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1027": {
+      "longitude": 118.742891,
+      "latitude": 32.029493,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1028": {
+      "longitude": 118.823501,
+      "latitude": 32.025318,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1029": {
+      "longitude": 118.849726,
+      "latitude": 32.041937,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1030": {
+      "longitude": 118.788108,
+      "latitude": 32.060289,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1031": {
+      "longitude": 118.850675,
+      "latitude": 32.042375,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1032": {
+      "longitude": 118.743982,
+      "latitude": 32.018652,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1033": {
+      "longitude": 118.757809,
+      "latitude": 32.017205,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1034": {
+      "longitude": 118.748825,
+      "latitude": 32.017275,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1035": {
+      "longitude": 118.790846,
+      "latitude": 32.049574,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1036": {
+      "longitude": 118.747862,
+      "latitude": 32.017754,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1037": {
+      "longitude": 118.786554,
+      "latitude": 32.053324,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1038": {
+      "longitude": 118.772118,
+      "latitude": 32.062163,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1039": {
+      "longitude": 118.787029,
+      "latitude": 32.051869,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1040": {
+      "longitude": 118.843447,
+      "latitude": 32.018903,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1041": {
+      "longitude": 118.841775,
+      "latitude": 32.039875,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1042": {
+      "longitude": 118.842122,
+      "latitude": 32.004122,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1043": {
+      "longitude": 118.808443,
+      "latitude": 32.075526,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1044": {
+      "longitude": 118.794833,
+      "latitude": 32.047686,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1045": {
+      "longitude": 118.847451,
+      "latitude": 32.018763,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1046": {
+      "longitude": 118.847778,
+      "latitude": 32.018744,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1047": {
+      "longitude": 118.829955,
+      "latitude": 32.018704,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1048": {
+      "longitude": 118.829191,
+      "latitude": 32.019213,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1049": {
+      "longitude": 118.78991,
+      "latitude": 32.04752,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1050": {
+      "longitude": 118.786563,
+      "latitude": 32.04933,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1051": {
+      "longitude": 118.788281,
+      "latitude": 32.047868,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1052": {
+      "longitude": 118.79411,
+      "latitude": 32.045751,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1053": {
+      "longitude": 118.789629,
+      "latitude": 32.046113,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1054": {
+      "longitude": 118.782929,
+      "latitude": 32.050366,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1055": {
+      "longitude": 118.784613,
+      "latitude": 32.047964,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1056": {
+      "longitude": 118.778377,
+      "latitude": 32.068005,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1057": {
+      "longitude": 118.774188,
+      "latitude": 32.053511,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1058": {
+      "longitude": 118.793375,
+      "latitude": 32.038425,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1059": {
+      "longitude": 118.789089,
+      "latitude": 32.038789,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1060": {
+      "longitude": 118.772321,
+      "latitude": 32.053745,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1061": {
+      "longitude": 118.780106,
+      "latitude": 32.063656,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1062": {
+      "longitude": 118.797554,
+      "latitude": 32.045996,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1063": {
+      "longitude": 118.788529,
+      "latitude": 32.03694,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1064": {
+      "longitude": 118.734903,
+      "latitude": 32.036598,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1065": {
+      "longitude": 118.780188,
+      "latitude": 32.063548,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1066": {
+      "longitude": 118.807394,
+      "latitude": 32.045634,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1067": {
+      "longitude": 118.735651,
+      "latitude": 32.036701,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1068": {
+      "longitude": 118.753515,
+      "latitude": 32.082493,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1069": {
+      "longitude": 118.807697,
+      "latitude": 32.009701,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1070": {
+      "longitude": 118.753726,
+      "latitude": 32.018729,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1071": {
+      "longitude": 118.807612,
+      "latitude": 32.009553,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1072": {
+      "longitude": 118.735407,
+      "latitude": 32.0376,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1073": {
+      "longitude": 118.780831,
+      "latitude": 32.036869,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1074": {
+      "longitude": 118.815257,
+      "latitude": 32.073339,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1075": {
+      "longitude": 118.734165,
+      "latitude": 32.081861,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1076": {
+      "longitude": 118.789838,
+      "latitude": 32.018732,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1077": {
+      "longitude": 118.744106,
+      "latitude": 32.028762,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1078": {
+      "longitude": 118.743168,
+      "latitude": 32.082341,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1079": {
+      "longitude": 118.780746,
+      "latitude": 32.036535,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1080": {
+      "longitude": 118.735825,
+      "latitude": 32.037425,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1081": {
+      "longitude": 118.798749,
+      "latitude": 32.046541,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1082": {
+      "longitude": 118.753924,
+      "latitude": 32.082333,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1083": {
+      "longitude": 118.781,
+      "latitude": 32.046231,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1084": {
+      "longitude": 118.770232,
+      "latitude": 32.019601,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1085": {
+      "longitude": 118.735959,
+      "latitude": 32.037366,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1086": {
+      "longitude": 118.771292,
+      "latitude": 32.055869,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1087": {
+      "longitude": 118.788355,
+      "latitude": 32.03628,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1088": {
+      "longitude": 118.806688,
+      "latitude": 32.009113,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1089": {
+      "longitude": 118.735976,
+      "latitude": 32.036529,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1090": {
+      "longitude": 118.751881,
+      "latitude": 32.091323,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1091": {
+      "longitude": 118.735889,
+      "latitude": 32.037671,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1092": {
+      "longitude": 118.798504,
+      "latitude": 32.036076,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1093": {
+      "longitude": 118.734004,
+      "latitude": 32.081419,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1094": {
+      "longitude": 118.751954,
+      "latitude": 32.019555,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1095": {
+      "longitude": 118.772176,
+      "latitude": 32.07266,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1096": {
+      "longitude": 118.797564,
+      "latitude": 32.035957,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1097": {
+      "longitude": 118.832955,
+      "latitude": 32.037688,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1098": {
+      "longitude": 118.78989,
+      "latitude": 32.028835,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1099": {
+      "longitude": 118.754006,
+      "latitude": 32.028749,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1100": {
+      "longitude": 118.736237,
+      "latitude": 32.064495,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1101": {
+      "longitude": 118.780313,
+      "latitude": 32.020128,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1102": {
+      "longitude": 118.742619,
+      "latitude": 32.055097,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1103": {
+      "longitude": 118.787701,
+      "latitude": 32.037477,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1104": {
+      "longitude": 118.752675,
+      "latitude": 32.044825,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1105": {
+      "longitude": 118.797518,
+      "latitude": 32.035866,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1106": {
+      "longitude": 118.78797,
+      "latitude": 32.03785,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1107": {
+      "longitude": 118.742571,
+      "latitude": 32.054757,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1108": {
+      "longitude": 118.751738,
+      "latitude": 32.01965,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1109": {
+      "longitude": 118.844502,
+      "latitude": 32.027945,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1110": {
+      "longitude": 118.797492,
+      "latitude": 32.03577,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1111": {
+      "longitude": 118.751495,
+      "latitude": 32.045636,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1112": {
+      "longitude": 118.752357,
+      "latitude": 32.044795,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1113": {
+      "longitude": 118.742755,
+      "latitude": 32.028819,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1114": {
+      "longitude": 118.780208,
+      "latitude": 32.08065,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1115": {
+      "longitude": 118.743343,
+      "latitude": 32.092263,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1116": {
+      "longitude": 118.787378,
+      "latitude": 32.055112,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1117": {
+      "longitude": 118.781646,
+      "latitude": 32.027696,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1118": {
+      "longitude": 118.778625,
+      "latitude": 32.046812,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1119": {
+      "longitude": 118.808679,
+      "latitude": 32.010125,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1120": {
+      "longitude": 118.751512,
+      "latitude": 32.045274,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1121": {
+      "longitude": 118.742838,
+      "latitude": 32.02909,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1122": {
+      "longitude": 118.735675,
+      "latitude": 32.038375,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1123": {
+      "longitude": 118.81451,
+      "latitude": 32.07383,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1124": {
+      "longitude": 118.7992,
+      "latitude": 32.026867,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1125": {
+      "longitude": 118.796216,
+      "latitude": 32.027816,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1126": {
+      "longitude": 118.734926,
+      "latitude": 32.010224,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1127": {
+      "longitude": 118.743278,
+      "latitude": 32.064165,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1128": {
+      "longitude": 118.788428,
+      "latitude": 32.046499,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1129": {
+      "longitude": 118.753821,
+      "latitude": 32.018706,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1130": {
+      "longitude": 118.780593,
+      "latitude": 32.063289,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1131": {
+      "longitude": 118.735845,
+      "latitude": 32.037628,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1132": {
+      "longitude": 118.735794,
+      "latitude": 32.010765,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1133": {
+      "longitude": 118.778957,
+      "latitude": 32.037512,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1134": {
+      "longitude": 118.735862,
+      "latitude": 32.010724,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1135": {
+      "longitude": 118.753242,
+      "latitude": 32.080816,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1136": {
+      "longitude": 118.770314,
+      "latitude": 32.038105,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1137": {
+      "longitude": 118.781053,
+      "latitude": 32.019943,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1138": {
+      "longitude": 118.779242,
+      "latitude": 32.062847,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1139": {
+      "longitude": 118.744023,
+      "latitude": 32.008667,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1140": {
+      "longitude": 118.780551,
+      "latitude": 32.038283,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1141": {
+      "longitude": 118.735115,
+      "latitude": 32.011413,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1142": {
+      "longitude": 118.796345,
+      "latitude": 32.046221,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1143": {
+      "longitude": 118.745739,
+      "latitude": 32.01888,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1144": {
+      "longitude": 118.789755,
+      "latitude": 32.06537,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1145": {
+      "longitude": 118.78195,
+      "latitude": 32.045755,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1146": {
+      "longitude": 118.771867,
+      "latitude": 32.02618,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1147": {
+      "longitude": 118.81769,
+      "latitude": 32.065502,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1148": {
+      "longitude": 118.733542,
+      "latitude": 32.089317,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1149": {
+      "longitude": 118.746482,
+      "latitude": 32.046636,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1150": {
+      "longitude": 118.772415,
+      "latitude": 32.079981,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1151": {
+      "longitude": 118.764179,
+      "latitude": 32.008423,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1152": {
+      "longitude": 118.742656,
+      "latitude": 32.057306,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1153": {
+      "longitude": 118.809608,
+      "latitude": 32.011342,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1154": {
+      "longitude": 118.733088,
+      "latitude": 32.079749,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1155": {
+      "longitude": 118.823871,
+      "latitude": 32.025181,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1156": {
+      "longitude": 118.732435,
+      "latitude": 32.007791,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1157": {
+      "longitude": 118.737276,
+      "latitude": 32.016365,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1158": {
+      "longitude": 118.765432,
+      "latitude": 32.038765,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1159": {
+      "longitude": 118.803953,
+      "latitude": 32.034737,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1160": {
+      "longitude": 118.818636,
+      "latitude": 32.094035,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1161": {
+      "longitude": 118.818638,
+      "latitude": 32.094037,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1162": {
+      "longitude": 118.811122,
+      "latitude": 32.065445,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1163": {
+      "longitude": 118.775394,
+      "latitude": 32.055769,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1164": {
+      "longitude": 118.801387,
+      "latitude": 32.021623,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1165": {
+      "longitude": 118.744988,
+      "latitude": 32.040853,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1166": {
+      "longitude": 118.772184,
+      "latitude": 32.085904,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1167": {
+      "longitude": 118.736603,
+      "latitude": 32.076877,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1168": {
+      "longitude": 118.831517,
+      "latitude": 32.02433,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1169": {
+      "longitude": 118.826977,
+      "latitude": 32.033051,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1170": {
+      "longitude": 118.81214,
+      "latitude": 32.085058,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1171": {
+      "longitude": 118.811274,
+      "latitude": 32.042936,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1172": {
+      "longitude": 118.7496,
+      "latitude": 32.06543,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1173": {
+      "longitude": 118.804187,
+      "latitude": 32.036544,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1174": {
+      "longitude": 118.789662,
+      "latitude": 32.058892,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1175": {
+      "longitude": 118.749743,
+      "latitude": 32.012473,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1176": {
+      "longitude": 118.820836,
+      "latitude": 32.068502,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1177": {
+      "longitude": 118.748682,
+      "latitude": 32.086689,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1178": {
+      "longitude": 118.748233,
+      "latitude": 32.085854,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1179": {
+      "longitude": 118.794921,
+      "latitude": 32.050641,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1180": {
+      "longitude": 118.787553,
+      "latitude": 32.057994,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1181": {
+      "longitude": 118.84229,
+      "latitude": 32.0445,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1182": {
+      "longitude": 118.742436,
+      "latitude": 32.002447,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1183": {
+      "longitude": 118.750891,
+      "latitude": 32.078467,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1184": {
+      "longitude": 118.808139,
+      "latitude": 32.075406,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1185": {
+      "longitude": 118.846577,
+      "latitude": 32.019201,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1186": {
+      "longitude": 118.809142,
+      "latitude": 32.075481,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1187": {
+      "longitude": 118.812749,
+      "latitude": 32.066882,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1188": {
+      "longitude": 118.7802,
+      "latitude": 32.037251,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1189": {
+      "longitude": 118.735545,
+      "latitude": 32.064216,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1190": {
+      "longitude": 118.743831,
+      "latitude": 32.01846,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1191": {
+      "longitude": 118.780606,
+      "latitude": 32.036725,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1192": {
+      "longitude": 118.807651,
+      "latitude": 32.045734,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1193": {
+      "longitude": 118.770208,
+      "latitude": 32.06425,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1194": {
+      "longitude": 118.798731,
+      "latitude": 32.027478,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1195": {
+      "longitude": 118.796993,
+      "latitude": 32.027906,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1196": {
+      "longitude": 118.752454,
+      "latitude": 32.045219,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1197": {
+      "longitude": 118.735845,
+      "latitude": 32.037628,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1198": {
+      "longitude": 118.751999,
+      "latitude": 32.019527,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1199": {
+      "longitude": 118.788176,
+      "latitude": 32.010751,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1200": {
+      "longitude": 118.73597,
+      "latitude": 32.037663,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1201": {
+      "longitude": 118.753289,
+      "latitude": 32.083062,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1202": {
+      "longitude": 118.743313,
+      "latitude": 32.028941,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1203": {
+      "longitude": 118.743324,
+      "latitude": 32.028963,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1204": {
+      "longitude": 118.744058,
+      "latitude": 32.092127,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1205": {
+      "longitude": 118.788096,
+      "latitude": 32.029005,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1206": {
+      "longitude": 118.770358,
+      "latitude": 32.02022,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1207": {
+      "longitude": 118.736486,
+      "latitude": 32.054404,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1208": {
+      "longitude": 118.772114,
+      "latitude": 32.044931,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1209": {
+      "longitude": 118.780766,
+      "latitude": 32.062718,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1210": {
+      "longitude": 118.772613,
+      "latitude": 32.045434,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1211": {
+      "longitude": 118.807887,
+      "latitude": 32.056274,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1212": {
+      "longitude": 118.769709,
+      "latitude": 32.008858,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1213": {
+      "longitude": 118.796076,
+      "latitude": 32.027694,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1214": {
+      "longitude": 118.735616,
+      "latitude": 32.011627,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1215": {
+      "longitude": 118.741944,
+      "latitude": 32.046188,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1216": {
+      "longitude": 118.737023,
+      "latitude": 32.010406,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1217": {
+      "longitude": 118.762531,
+      "latitude": 32.02973,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1218": {
+      "longitude": 118.77181,
+      "latitude": 32.026267,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1219": {
+      "longitude": 118.787779,
+      "latitude": 32.029564,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1220": {
+      "longitude": 118.796534,
+      "latitude": 32.017583,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1221": {
+      "longitude": 118.778978,
+      "latitude": 32.065691,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1222": {
+      "longitude": 118.771598,
+      "latitude": 32.026137,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1223": {
+      "longitude": 118.78093,
+      "latitude": 32.062096,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1224": {
+      "longitude": 118.813694,
+      "latitude": 32.018345,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1225": {
+      "longitude": 118.786938,
+      "latitude": 32.011186,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1226": {
+      "longitude": 118.752163,
+      "latitude": 32.052995,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1227": {
+      "longitude": 118.798726,
+      "latitude": 32.03904,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1228": {
+      "longitude": 118.780989,
+      "latitude": 32.026024,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1229": {
+      "longitude": 118.771809,
+      "latitude": 32.025957,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1230": {
+      "longitude": 118.768805,
+      "latitude": 32.071836,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1231": {
+      "longitude": 118.78684,
+      "latitude": 32.01124,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1232": {
+      "longitude": 118.818591,
+      "latitude": 32.046906,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1233": {
+      "longitude": 118.831742,
+      "latitude": 32.029414,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1234": {
+      "longitude": 118.754328,
+      "latitude": 32.039152,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1235": {
+      "longitude": 118.743773,
+      "latitude": 32.030531,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1236": {
+      "longitude": 118.780111,
+      "latitude": 32.066532,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1237": {
+      "longitude": 118.755981,
+      "latitude": 32.090683,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1238": {
+      "longitude": 118.780776,
+      "latitude": 32.02554,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1239": {
+      "longitude": 118.804016,
+      "latitude": 32.036523,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1240": {
+      "longitude": 118.737664,
+      "latitude": 32.047384,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1241": {
+      "longitude": 118.743677,
+      "latitude": 32.039721,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1242": {
+      "longitude": 118.743305,
+      "latitude": 32.093682,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1243": {
+      "longitude": 118.750378,
+      "latitude": 32.053395,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1244": {
+      "longitude": 118.840115,
+      "latitude": 32.038346,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1245": {
+      "longitude": 118.756306,
+      "latitude": 32.010188,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1246": {
+      "longitude": 118.783369,
+      "latitude": 32.072774,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1247": {
+      "longitude": 118.804572,
+      "latitude": 32.034974,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1248": {
+      "longitude": 118.744678,
+      "latitude": 32.034125,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1249": {
+      "longitude": 118.756445,
+      "latitude": 32.009509,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1250": {
+      "longitude": 118.756477,
+      "latitude": 32.009441,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1251": {
+      "longitude": 118.823434,
+      "latitude": 32.039698,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1252": {
+      "longitude": 118.774526,
+      "latitude": 32.018354,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1253": {
+      "longitude": 118.736534,
+      "latitude": 32.061217,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1254": {
+      "longitude": 118.732918,
+      "latitude": 32.07944,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1255": {
+      "longitude": 118.765535,
+      "latitude": 32.009086,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1256": {
+      "longitude": 118.732196,
+      "latitude": 32.079941,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1257": {
+      "longitude": 118.791723,
+      "latitude": 32.070832,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1258": {
+      "longitude": 118.747495,
+      "latitude": 32.017826,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1259": {
+      "longitude": 118.747551,
+      "latitude": 32.017949,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1260": {
+      "longitude": 118.756854,
+      "latitude": 32.009933,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1261": {
+      "longitude": 118.774437,
+      "latitude": 32.089521,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1262": {
+      "longitude": 118.747656,
+      "latitude": 32.011067,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1263": {
+      "longitude": 118.732199,
+      "latitude": 32.079688,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1264": {
+      "longitude": 118.750613,
+      "latitude": 32.052385,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1265": {
+      "longitude": 118.782149,
+      "latitude": 32.025229,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1266": {
+      "longitude": 118.80416,
+      "latitude": 32.034675,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1267": {
+      "longitude": 118.823522,
+      "latitude": 32.024898,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1268": {
+      "longitude": 118.788338,
+      "latitude": 32.049323,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1269": {
+      "longitude": 118.765089,
+      "latitude": 32.075152,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1270": {
+      "longitude": 118.810225,
+      "latitude": 32.084075,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1271": {
+      "longitude": 118.795875,
+      "latitude": 32.016075,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1272": {
+      "longitude": 118.737483,
+      "latitude": 32.016263,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1273": {
+      "longitude": 118.733244,
+      "latitude": 32.015824,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1274": {
+      "longitude": 118.732077,
+      "latitude": 32.07952,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1275": {
+      "longitude": 118.74612,
+      "latitude": 32.049044,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1276": {
+      "longitude": 118.838175,
+      "latitude": 32.09135,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1277": {
+      "longitude": 118.732285,
+      "latitude": 32.016285,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1278": {
+      "longitude": 118.757808,
+      "latitude": 32.036653,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1279": {
+      "longitude": 118.750641,
+      "latitude": 32.060948,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1280": {
+      "longitude": 118.823924,
+      "latitude": 32.024442,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1281": {
+      "longitude": 118.756864,
+      "latitude": 32.020674,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1282": {
+      "longitude": 118.76808,
+      "latitude": 32.043283,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1283": {
+      "longitude": 118.738634,
+      "latitude": 32.043834,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1284": {
+      "longitude": 118.779419,
+      "latitude": 32.05877,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1285": {
+      "longitude": 118.795001,
+      "latitude": 32.039833,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1286": {
+      "longitude": 118.766531,
+      "latitude": 32.009358,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1287": {
+      "longitude": 118.819377,
+      "latitude": 32.093652,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1288": {
+      "longitude": 118.834824,
+      "latitude": 32.0409,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1289": {
+      "longitude": 118.801314,
+      "latitude": 32.021889,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1290": {
+      "longitude": 118.784716,
+      "latitude": 32.009468,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1291": {
+      "longitude": 118.801332,
+      "latitude": 32.02189,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1292": {
+      "longitude": 118.819468,
+      "latitude": 32.093796,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1293": {
+      "longitude": 118.830844,
+      "latitude": 32.042778,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1294": {
+      "longitude": 118.748925,
+      "latitude": 32.010525,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1295": {
+      "longitude": 118.811874,
+      "latitude": 32.007618,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1296": {
+      "longitude": 118.771537,
+      "latitude": 32.023775,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1297": {
+      "longitude": 118.761843,
+      "latitude": 32.050302,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1298": {
+      "longitude": 118.78296,
+      "latitude": 32.04242,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1299": {
+      "longitude": 118.766692,
+      "latitude": 32.034877,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1300": {
+      "longitude": 118.787719,
+      "latitude": 32.068512,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1301": {
+      "longitude": 118.78352,
+      "latitude": 32.073515,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1302": {
+      "longitude": 118.749115,
+      "latitude": 32.020841,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1303": {
+      "longitude": 118.749522,
+      "latitude": 32.064537,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1304": {
+      "longitude": 118.740865,
+      "latitude": 32.023079,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1305": {
+      "longitude": 118.759586,
+      "latitude": 32.032558,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1306": {
+      "longitude": 118.763031,
+      "latitude": 32.059876,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1307": {
+      "longitude": 118.749467,
+      "latitude": 32.065853,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1308": {
+      "longitude": 118.824262,
+      "latitude": 32.024007,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1309": {
+      "longitude": 118.838774,
+      "latitude": 32.031071,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1310": {
+      "longitude": 118.749242,
+      "latitude": 32.01253,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1311": {
+      "longitude": 118.784514,
+      "latitude": 32.087555,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1312": {
+      "longitude": 118.813142,
+      "latitude": 32.064849,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1313": {
+      "longitude": 118.740713,
+      "latitude": 32.023646,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1314": {
+      "longitude": 118.748338,
+      "latitude": 32.068038,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1315": {
+      "longitude": 118.774586,
+      "latitude": 32.014715,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1316": {
+      "longitude": 118.768423,
+      "latitude": 32.065772,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1317": {
+      "longitude": 118.849339,
+      "latitude": 32.048499,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1318": {
+      "longitude": 118.728507,
+      "latitude": 32.012337,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1319": {
+      "longitude": 118.786224,
+      "latitude": 32.012868,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1320": {
+      "longitude": 118.768573,
+      "latitude": 32.066951,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1321": {
+      "longitude": 118.787268,
+      "latitude": 32.0122,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1322": {
+      "longitude": 118.792804,
+      "latitude": 32.050719,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1323": {
+      "longitude": 118.849227,
+      "latitude": 32.041985,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1324": {
+      "longitude": 118.840919,
+      "latitude": 32.042825,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1325": {
+      "longitude": 118.774607,
+      "latitude": 32.015963,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1326": {
+      "longitude": 118.738973,
+      "latitude": 32.097375,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1327": {
+      "longitude": 118.749651,
+      "latitude": 32.016579,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1328": {
+      "longitude": 118.793648,
+      "latitude": 32.064951,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1329": {
+      "longitude": 118.793569,
+      "latitude": 32.065016,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1330": {
+      "longitude": 118.751828,
+      "latitude": 32.059007,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1331": {
+      "longitude": 118.769111,
+      "latitude": 32.060724,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1332": {
+      "longitude": 118.832476,
+      "latitude": 32.018483,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1333": {
+      "longitude": 118.793927,
+      "latitude": 32.045349,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1334": {
+      "longitude": 118.788761,
+      "latitude": 32.046633,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1335": {
+      "longitude": 118.784833,
+      "latitude": 32.047242,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1336": {
+      "longitude": 118.787201,
+      "latitude": 32.069752,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1337": {
+      "longitude": 118.775359,
+      "latitude": 32.05037,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1338": {
+      "longitude": 118.783225,
+      "latitude": 32.072675,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1339": {
+      "longitude": 118.781406,
+      "latitude": 32.040589,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1340": {
+      "longitude": 118.744186,
+      "latitude": 32.082219,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1341": {
+      "longitude": 118.753457,
+      "latitude": 32.081941,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1342": {
+      "longitude": 118.744515,
+      "latitude": 32.064166,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1343": {
+      "longitude": 118.743687,
+      "latitude": 32.018339,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1344": {
+      "longitude": 118.788154,
+      "latitude": 32.046134,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1345": {
+      "longitude": 118.78079,
+      "latitude": 32.036656,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1346": {
+      "longitude": 118.798789,
+      "latitude": 32.019411,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1347": {
+      "longitude": 118.788556,
+      "latitude": 32.037841,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1348": {
+      "longitude": 118.760827,
+      "latitude": 32.019193,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1349": {
+      "longitude": 118.735813,
+      "latitude": 32.056079,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1350": {
+      "longitude": 118.744359,
+      "latitude": 32.083354,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1351": {
+      "longitude": 118.736567,
+      "latitude": 32.03648,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1352": {
+      "longitude": 118.787775,
+      "latitude": 32.010975,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1353": {
+      "longitude": 118.780864,
+      "latitude": 32.062717,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1354": {
+      "longitude": 118.735648,
+      "latitude": 32.038491,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1355": {
+      "longitude": 118.780925,
+      "latitude": 32.026625,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1356": {
+      "longitude": 118.742775,
+      "latitude": 32.029225,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1357": {
+      "longitude": 118.773014,
+      "latitude": 32.036895,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1358": {
+      "longitude": 118.826412,
+      "latitude": 32.053654,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1359": {
+      "longitude": 118.78876,
+      "latitude": 32.011872,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1360": {
+      "longitude": 118.787316,
+      "latitude": 32.011264,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1361": {
+      "longitude": 118.816403,
+      "latitude": 32.034991,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1362": {
+      "longitude": 118.818176,
+      "latitude": 32.046864,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1363": {
+      "longitude": 118.79124,
+      "latitude": 32.064771,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1364": {
+      "longitude": 118.773335,
+      "latitude": 32.072036,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1365": {
+      "longitude": 118.741358,
+      "latitude": 32.055477,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1366": {
+      "longitude": 118.770931,
+      "latitude": 32.05731,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1367": {
+      "longitude": 118.737211,
+      "latitude": 32.083378,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1368": {
+      "longitude": 118.741316,
+      "latitude": 32.055521,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1369": {
+      "longitude": 118.780255,
+      "latitude": 32.02549,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1370": {
+      "longitude": 118.822322,
+      "latitude": 32.044901,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1371": {
+      "longitude": 118.746575,
+      "latitude": 32.056425,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1372": {
+      "longitude": 118.733618,
+      "latitude": 32.079602,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1373": {
+      "longitude": 118.796761,
+      "latitude": 32.007547,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1374": {
+      "longitude": 118.732975,
+      "latitude": 32.079925,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1375": {
+      "longitude": 118.823124,
+      "latitude": 32.025784,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1376": {
+      "longitude": 118.783062,
+      "latitude": 32.072126,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1377": {
+      "longitude": 118.797122,
+      "latitude": 32.016368,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1378": {
+      "longitude": 118.782441,
+      "latitude": 32.026203,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1379": {
+      "longitude": 118.76192,
+      "latitude": 32.025228,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1380": {
+      "longitude": 118.746636,
+      "latitude": 32.017322,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1381": {
+      "longitude": 118.740798,
+      "latitude": 32.045193,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1382": {
+      "longitude": 118.788261,
+      "latitude": 32.012811,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1383": {
+      "longitude": 118.772617,
+      "latitude": 32.066564,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1384": {
+      "longitude": 118.772347,
+      "latitude": 32.084675,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1385": {
+      "longitude": 118.732727,
+      "latitude": 32.007813,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1386": {
+      "longitude": 118.79457,
+      "latitude": 32.046754,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1387": {
+      "longitude": 118.732235,
+      "latitude": 32.080081,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1388": {
+      "longitude": 118.746437,
+      "latitude": 32.070761,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1389": {
+      "longitude": 118.813762,
+      "latitude": 32.030399,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1390": {
+      "longitude": 118.750515,
+      "latitude": 32.061624,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1391": {
+      "longitude": 118.823315,
+      "latitude": 32.039879,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1392": {
+      "longitude": 118.796742,
+      "latitude": 32.053681,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1393": {
+      "longitude": 118.747904,
+      "latitude": 32.046664,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1394": {
+      "longitude": 118.759207,
+      "latitude": 32.039441,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1395": {
+      "longitude": 118.732905,
+      "latitude": 32.015988,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1396": {
+      "longitude": 118.813825,
+      "latitude": 32.042975,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1397": {
+      "longitude": 118.797329,
+      "latitude": 32.022669,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1398": {
+      "longitude": 118.766651,
+      "latitude": 32.009309,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1399": {
+      "longitude": 118.734718,
+      "latitude": 32.013934,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1400": {
+      "longitude": 118.734677,
+      "latitude": 32.014116,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1401": {
+      "longitude": 118.766126,
+      "latitude": 32.009382,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1402": {
+      "longitude": 118.734889,
+      "latitude": 32.014188,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1403": {
+      "longitude": 118.801357,
+      "latitude": 32.060852,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1404": {
+      "longitude": 118.784787,
+      "latitude": 32.01148,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1405": {
+      "longitude": 118.734804,
+      "latitude": 32.014324,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1406": {
+      "longitude": 118.740254,
+      "latitude": 32.061066,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1407": {
+      "longitude": 118.751139,
+      "latitude": 32.059863,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1408": {
+      "longitude": 118.810651,
+      "latitude": 32.085171,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1409": {
+      "longitude": 118.776323,
+      "latitude": 32.091278,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1410": {
+      "longitude": 118.767412,
+      "latitude": 32.090931,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1411": {
+      "longitude": 118.808893,
+      "latitude": 32.068443,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1412": {
+      "longitude": 118.820878,
+      "latitude": 32.094177,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1413": {
+      "longitude": 118.815101,
+      "latitude": 32.014714,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1414": {
+      "longitude": 118.754035,
+      "latitude": 32.077738,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1415": {
+      "longitude": 118.733042,
+      "latitude": 32.023553,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1416": {
+      "longitude": 118.749883,
+      "latitude": 32.00996,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1417": {
+      "longitude": 118.749606,
+      "latitude": 32.065724,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1418": {
+      "longitude": 118.73459,
+      "latitude": 32.015602,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1419": {
+      "longitude": 118.812749,
+      "latitude": 32.066882,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1420": {
+      "longitude": 118.766878,
+      "latitude": 32.059007,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1421": {
+      "longitude": 118.804045,
+      "latitude": 32.075761,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1422": {
+      "longitude": 118.813207,
+      "latitude": 32.066627,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1423": {
+      "longitude": 118.813794,
+      "latitude": 32.06579,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1424": {
+      "longitude": 118.774612,
+      "latitude": 32.015959,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1425": {
+      "longitude": 118.770017,
+      "latitude": 32.064186,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1426": {
+      "longitude": 118.832987,
+      "latitude": 32.080384,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1427": {
+      "longitude": 118.785493,
+      "latitude": 32.057789,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1428": {
+      "longitude": 118.85051,
+      "latitude": 32.049053,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1429": {
+      "longitude": 118.808316,
+      "latitude": 32.075434,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1430": {
+      "longitude": 118.783206,
+      "latitude": 32.060861,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1431": {
+      "longitude": 118.7957,
+      "latitude": 32.044603,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1432": {
+      "longitude": 118.784995,
+      "latitude": 32.044494,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1433": {
+      "longitude": 118.785236,
+      "latitude": 32.04312,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1434": {
+      "longitude": 118.774232,
+      "latitude": 32.054519,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1435": {
+      "longitude": 118.782004,
+      "latitude": 32.042251,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1436": {
+      "longitude": 118.791453,
+      "latitude": 32.037183,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1437": {
+      "longitude": 118.781732,
+      "latitude": 32.040654,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1438": {
+      "longitude": 118.783236,
+      "latitude": 32.039668,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1439": {
+      "longitude": 118.813725,
+      "latitude": 32.042175,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1440": {
+      "longitude": 118.806325,
+      "latitude": 32.045975,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1441": {
+      "longitude": 118.814885,
+      "latitude": 32.019121,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1442": {
+      "longitude": 118.742706,
+      "latitude": 32.046155,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1443": {
+      "longitude": 118.752975,
+      "latitude": 32.008275,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1444": {
+      "longitude": 118.773069,
+      "latitude": 32.072609,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1445": {
+      "longitude": 118.787611,
+      "latitude": 32.008544,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1446": {
+      "longitude": 118.733237,
+      "latitude": 32.080834,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1447": {
+      "longitude": 118.768675,
+      "latitude": 32.010025,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1448": {
+      "longitude": 118.791075,
+      "latitude": 32.065175,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1449": {
+      "longitude": 118.736631,
+      "latitude": 32.029683,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1450": {
+      "longitude": 118.74365,
+      "latitude": 32.093189,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1451": {
+      "longitude": 118.777185,
+      "latitude": 32.05396,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1452": {
+      "longitude": 118.735728,
+      "latitude": 32.043321,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1453": {
+      "longitude": 118.800594,
+      "latitude": 32.083795,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1454": {
+      "longitude": 118.733619,
+      "latitude": 32.01264,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1455": {
+      "longitude": 118.774614,
+      "latitude": 32.019533,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1456": {
+      "longitude": 118.750239,
+      "latitude": 32.052706,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1457": {
+      "longitude": 118.733738,
+      "latitude": 32.022279,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1458": {
+      "longitude": 118.782963,
+      "latitude": 32.04352,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1459": {
+      "longitude": 118.73284,
+      "latitude": 32.015966,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1460": {
+      "longitude": 118.765075,
+      "latitude": 32.039525,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1461": {
+      "longitude": 118.818406,
+      "latitude": 32.094101,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1462": {
+      "longitude": 118.811375,
+      "latitude": 32.081425,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1463": {
+      "longitude": 118.773434,
+      "latitude": 32.051565,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1464": {
+      "longitude": 118.73492,
+      "latitude": 32.014023,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1465": {
+      "longitude": 118.738209,
+      "latitude": 32.031013,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1466": {
+      "longitude": 118.732071,
+      "latitude": 32.076456,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1467": {
+      "longitude": 118.811517,
+      "latitude": 32.056933,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1468": {
+      "longitude": 118.751162,
+      "latitude": 32.059855,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1469": {
+      "longitude": 118.812834,
+      "latitude": 32.006423,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1470": {
+      "longitude": 118.839239,
+      "latitude": 32.028661,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1471": {
+      "longitude": 118.734709,
+      "latitude": 32.014515,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1472": {
+      "longitude": 118.830965,
+      "latitude": 32.032954,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1473": {
+      "longitude": 118.749902,
+      "latitude": 32.00951,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1474": {
+      "longitude": 118.783175,
+      "latitude": 32.080025,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1475": {
+      "longitude": 118.750258,
+      "latitude": 32.053638,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1476": {
+      "longitude": 118.809915,
+      "latitude": 32.012032,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1477": {
+      "longitude": 118.744057,
+      "latitude": 32.052105,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1478": {
+      "longitude": 118.781775,
+      "latitude": 32.045475,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1479": {
+      "longitude": 118.780651,
+      "latitude": 32.009672,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1480": {
+      "longitude": 118.805317,
+      "latitude": 32.026225,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1481": {
+      "longitude": 118.74662,
+      "latitude": 32.037837,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1482": {
+      "longitude": 118.73578,
+      "latitude": 32.03929,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1483": {
+      "longitude": 118.737387,
+      "latitude": 32.029489,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1484": {
+      "longitude": 118.782845,
+      "latitude": 32.053761,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1485": {
+      "longitude": 118.810529,
+      "latitude": 32.037918,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1486": {
+      "longitude": 118.750025,
+      "latitude": 32.053125,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1487": {
+      "longitude": 118.746729,
+      "latitude": 32.007774,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1488": {
+      "longitude": 118.745738,
+      "latitude": 32.033954,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1489": {
+      "longitude": 118.818575,
+      "latitude": 32.093875,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1490": {
+      "longitude": 118.784483,
+      "latitude": 32.073938,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1491": {
+      "longitude": 118.749446,
+      "latitude": 32.065794,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1492": {
+      "longitude": 118.784573,
+      "latitude": 32.044719,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1493": {
+      "longitude": 118.784572,
+      "latitude": 32.043383,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1494": {
+      "longitude": 118.779144,
+      "latitude": 32.065804,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1495": {
+      "longitude": 118.78189,
+      "latitude": 32.040624,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1496": {
+      "longitude": 118.752691,
+      "latitude": 32.044704,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1497": {
+      "longitude": 118.817701,
+      "latitude": 32.090201,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1498": {
+      "longitude": 118.827233,
+      "latitude": 32.035844,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1499": {
+      "longitude": 118.74133,
+      "latitude": 32.054816,
+      "coordinate_system": "GCJ-02"
+    },
+    "AM1500": {
+      "longitude": 118.765226,
+      "latitude": 32.009342,
+      "coordinate_system": "GCJ-02"
+    }
+  }
+}

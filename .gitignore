@@ -1,0 +1,13 @@
+# 数据抓取产物与临时文件
+work/
+_incoming/
+deploy/
+
+# 密钥：绝对不要提交
+work/amap-key.txt
+*.key
+
+# 备份与系统文件
+*.bak.json
+Thumbs.db
+.DS_Store
