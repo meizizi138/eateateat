@@ -104,16 +104,16 @@ try{
   render();setDataUpdated();
   (async()=>{
     const seen=new Set(restaurants.map(r=>r.id));
-    for(const name of (index.chunks||[]).slice(1)){
+    const rest=(index.chunks||[]).slice(1);
+    await Promise.all(rest.map(async(name)=>{
       try{
         const arr=await fetchJson('data/'+name);
         let added=0;
         for(const r of arr){if(!seen.has(r.id)){seen.add(r.id);restaurants.push(r);added++;}}
-        data.restaurants=restaurants;
-        if(added){render();setDataUpdated();}
+        if(added){data.restaurants=restaurants;render();setDataUpdated();}
         if(pendingDetailId){const found=restaurants.find(r=>r.id===pendingDetailId);if(found){openDetail(pendingDetailId);pendingDetailId=null;}}
       }catch(err){console.warn('分片加载失败',name,err);}
-    }
+    }));
     if(pendingDetailId){toast('没有找到这家店');pendingDetailId=null;}
     render();
   })();
