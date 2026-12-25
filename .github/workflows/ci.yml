@@ -16,4 +16,4 @@ jobs:
         with:
           node-version: 20
       - name: 逻辑与数据测试
-        run: node --test tests/
+        run: node --test tests/logic.test.mjs tests/data.test.mjs

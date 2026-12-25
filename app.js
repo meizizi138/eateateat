@@ -290,6 +290,8 @@ function setViewMode(mode) {
   mapState.visible = isMap;
   document.getElementById('viewList').classList.toggle('active', !isMap);
   document.getElementById('viewMap').classList.toggle('active', isMap);
+  document.getElementById('viewList').setAttribute('aria-pressed', String(!isMap));
+  document.getElementById('viewMap').setAttribute('aria-pressed', String(isMap));
   document.getElementById('mapView').hidden = !isMap;
   document.getElementById('cards').hidden = isMap;
   document.getElementById('empty').hidden = true;

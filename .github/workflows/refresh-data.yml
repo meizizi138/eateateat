@@ -33,7 +33,7 @@ jobs:
         run: node tools/build_data.mjs
 
       - name: 跑测试
-        run: node --test tests/
+        run: node --test tests/logic.test.mjs tests/data.test.mjs
 
       - name: 提交数据变化
         run: |

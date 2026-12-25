@@ -6,6 +6,6 @@
   "scripts": {
     "build:data": "node tools/build_data.mjs",
     "build:dist": "node tools/build_dist.mjs",
-    "test": "node --test tests/"
+    "test": "node --test tests/logic.test.mjs tests/data.test.mjs"
   }
 }
