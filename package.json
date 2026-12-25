@@ -1,0 +1,11 @@
+{
+  "name": "shiquan-sipailou",
+  "private": true,
+  "type": "module",
+  "description": "食圈 · 从四牌楼出发 —— 东南大学四牌楼校区餐饮决策工具",
+  "scripts": {
+    "build:data": "node tools/build_data.mjs",
+    "build:dist": "node tools/build_dist.mjs",
+    "test": "node --test tests/"
+  }
+}

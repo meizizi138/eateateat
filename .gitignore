@@ -1,7 +1,8 @@
-# 数据抓取产物与临时文件
+# 抓取缓存与临时文件
 work/
 _incoming/
 deploy/
+node_modules/
 
 # 密钥：绝对不要提交
 work/amap-key.txt

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meizizi138.github.io/eateateat/sitemap.xml

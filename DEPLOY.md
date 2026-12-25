@@ -1,62 +1,45 @@
 # 部署
 
-站点是纯静态的：没有后端、没有构建步骤，把文件放到任何静态托管上就能跑。
+站点是纯静态的：没有后端、没有构建步骤，放到任何静态托管上就能跑。
 
-发布产物在 `deploy/`（约 2 MB，9 个文件），也可以用仓库根目录直接发布。
+线上地址：<https://meizizi138.github.io/eateateat/>
 
-## 方案 A：GitHub Pages（推荐）
+## GitHub Pages（当前使用）
 
-仓库已经初始化好，本地有一次提交。你只需要建远程仓库并推上去。
+仓库 `meizizi138/eateateat`，`Settings → Pages → Deploy from a branch → main / (root)`。
+每次推送到 `main` 后约 1 分钟自动重新发布。
 
-1. 在 GitHub 新建一个仓库，**Public**，不要勾选 "Add a README"。
-2. 在本机执行（把地址换成你自己的）：
-
-```bat
-cd /d D:\deepseek\.dsh\人工智能+
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git branch -M main
-git push -u origin main
-```
-
-3. 打开仓库 **Settings → Pages**：
-   - Source 选 **Deploy from a branch**
-   - Branch 选 **main**，目录选 **/(root)**
-   - Save
-4. 等 30–60 秒，访问 `https://<你的用户名>.github.io/<仓库名>/`
-
-> 仓库必须是 public：GitHub Pages 免费版不支持私有仓库发布。
-> 公开意味着 `data.json`（1500 家门店）也会公开，这本来就是产品数据，没敏感信息。
-
-## 方案 B：Netlify Drop（最快，拖一下就上线）
-
-1. 打开 <https://app.netlify.com/drop>
-2. 把 `D:\deepseek\.dsh\人工智能+\deploy` 整个文件夹拖进网页
-3. 立刻得到一个 `https://xxx.netlify.app` 链接，可以马上发给别人
-
-不需要先注册，想保留/改域名时再注册即可。
-
-## 方案 C：Vercel
+## Netlify Drop
 
 ```bat
-cd /d D:\deepseek\.dsh\人工智能+
-npx vercel --prod
+node tools\build_dist.mjs
 ```
 
-需要登录，首次会让你绑定账号。
+把生成的 `deploy/` 文件夹拖到 <https://app.netlify.com/drop> 即可。
+`deploy/` 已含 `data/`（分片）、`vendor/`（自托管 Leaflet）、`sw.js` 等全部运行时文件。
+
+## 自动更新数据
+
+仓库的 `Refresh data` 工作流每天北京时间 03:17 自动运行：抓高德 → 分片 → 测试 → 提交。
+首次使用需要加一个 Secret：
+
+1. 打开 <https://github.com/meizizi138/eateateat/settings/secrets/actions>
+2. **New repository secret** → Name 填 `AMAP_KEY` → Secret 填你的高德 Web 服务 Key
+3. 也可以到 Actions → Refresh data → **Run workflow** 手动触发
+
+## 手动更新
+
+```bat
+node tools\harvest.mjs 1500      :: 抓取（需环境变量 AMAP_KEY 或 work/amap-key.txt）
+node tools\build_data.mjs        :: 合并、裁剪、分片到 data/
+node --test tests/               :: 跑测试
+git add -A && git commit -m "更新门店数据" && git push
+```
 
 ## 注意事项
 
-- **绝对不要提交 `work/amap-key.txt`**：那是你的高德 Key，泄露后别人可以烧你的额度。`.gitignore` 已经把 `work/` 整个排除了。
-- 已改用 `.js` 后缀（原来是 `.mjs`）：部分托管平台会把 `.mjs` 当作 `application/octet-stream`，浏览器会拒绝加载 ES 模块、页面白屏。
-- 自定义域名：Netlify / Vercel / Cloudflare Pages 都支持，GitHub Pages 需要加一条 CNAME 记录。
-
-## 数据更新后怎么重新发布
-
-```bat
-node work\harvest.mjs 1500        :: 改数字即可扩到更多家
-python work\make_deploy.py        :: 重新生成 deploy/
-git add -A && git commit -m "更新门店数据"
-git push
-```
-
-GitHub Pages 会在推送后自动重新发布。
+- **不要提交 `work/amap-key.txt`**：`.gitignore` 已排除 `work/`，但手动 `git add -f` 时留意。
+- 运行时不再依赖任何境外静态资源：字体用系统字体，Leaflet / markercluster 已自托管在 `vendor/`。
+  唯一的外网请求是高德地图瓦片（地图底图只能用它的）。
+- 页面已改为 `.js` 后缀（不是 `.mjs`），避免托管平台把 `.mjs` 当 `application/octet-stream` 导致模块加载失败。
+- 自定义域名：GitHub Pages 在仓库加 `CNAME` 文件并在域名商加 DNS 记录；Netlify / Cloudflare Pages 在控制台绑定。

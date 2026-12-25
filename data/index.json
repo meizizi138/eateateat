@@ -1,0 +1,34 @@
+{
+ "schema_version": 4,
+ "project": "食圈 · 从四牌楼出发",
+ "updated_at": "2026-12-09",
+ "recorded_at": "2026-12-09",
+ "count": 1500,
+ "chunk_size": 200,
+ "chunks": [
+  "chunk-000.json",
+  "chunk-001.json",
+  "chunk-002.json",
+  "chunk-003.json",
+  "chunk-004.json",
+  "chunk-005.json",
+  "chunk-006.json",
+  "chunk-007.json"
+ ],
+ "statistics": {
+  "门店数": 1500,
+  "有参考人均": 1500,
+  "有营业时间": 1500,
+  "有评分": 1500,
+  "已补路线": 1500,
+  "半径米": 1100,
+  "网格间距度": 0.009
+ },
+ "notes": [
+  "门店来自高德地图开放平台网格检索（主城核心圈）。",
+  "人均、营业时间、评分均为高德 POI 记录值，非实时；营业状态未逐家核实。",
+  "路线为高德公交/地铁规划结果，单程，含步行与换乘，不含等位与用餐。"
+ ],
+ "offers": [],
+ "source_dataset": "高德 place/around 网格 + direction/transit"
+}

@@ -25,13 +25,18 @@ export function assess(r,f,offers=[]){
  return {restaurant:r,unmet,unknown,matched,tier,score:matched.length*6-unknown.length*3-unmet.length*20+(r.reference_price_cny!=null?3:0)+(route?4:0)};
 }
 export function recommend(restaurants,filters,offers=[],sort='match',keyword=''){
- const kw=keyword.trim().toLowerCase();
- const arr=restaurants.filter(r=>!kw||[r.name,r.address,r.category,r.filter_category].join(' ').toLowerCase().includes(kw)).map(r=>assess(r,filters,offers));
+ const tokens=String(keyword||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const arr=restaurants.filter(r=>{
+  if(!tokens.length)return true;
+  const hay=[r.name,r.address,r.category,r.filter_category,r.area||''].join(' ').toLowerCase();
+  return tokens.every(t=>hay.includes(t));
+ }).map(r=>assess(r,filters,offers));
  const tier={exact:0,pending:1,relaxed:2};
  arr.sort((a,b)=>{
   const t=tier[a.tier]-tier[b.tier];if(t)return t;
   if(sort==='price'){const diff=(a.restaurant.reference_price_cny??Infinity)-(b.restaurant.reference_price_cny??Infinity);if(diff)return diff;}
   if(sort==='time'){const diff=(a.restaurant.route?.minutes??Infinity)-(b.restaurant.route?.minutes??Infinity);if(diff)return diff;}
+  if(sort==='rating'){const diff=(b.restaurant.rating??-1)-(a.restaurant.rating??-1);if(diff)return diff;}
   return b.score-a.score||a.restaurant.id.localeCompare(b.restaurant.id);
  });return arr;
 }

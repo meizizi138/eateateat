@@ -30,7 +30,7 @@ function render(){
 }
 function sourceLinks(r){return (r.source_urls||[]).map((u,i)=>`<a href="${e(u)}" target="_blank" rel="noopener noreferrer">${e(r.source_platform||'来源页面')}${i?' · 补充来源':''}</a>`).join('');}
 function openDetail(id,show=true){
- const r=restaurants.find(x=>x.id===id);if(!r)return;currentDetail=id;const x=assess(r,applied,data.offers),offers=data.offers.filter(o=>o.restaurant_id===id);const route=r.route,url=routeUrl(r,false,route?.mode==='步行'?'walk':'bus');
+ const r=restaurants.find(x=>x.id===id);if(!r)return;currentDetail=id;try{const u=new URL(location.href);u.searchParams.set('id',id);history.replaceState(null,'',u.pathname+u.search);}catch{}const x=assess(r,applied,data.offers),offers=data.offers.filter(o=>o.restaurant_id===id);const route=r.route,url=routeUrl(r,false,route?.mode==='步行'?'walk':'bus');
  $('#detailContent').innerHTML=`<div class="detail-hero"><div class="eyebrow">${e(r.filter_category)} · 从四牌楼出发</div><h2 id="detailTitle">${e(r.name)}</h2><p>${e(r.address)}</p><div class="detail-facts"><div><strong>${r.reference_price_cny==null?'待确认':'¥'+e(r.reference_price_cny)}</strong><span>来源参考人均</span></div><div><strong>${route?e(route.minutes)+'分钟':'待查询'}</strong><span>高德出行参考耗时</span></div><div><strong>${r.rating?e(r.rating):'—'}</strong><span>${r.rating?'高德评分':'暂无评分记录'}</span></div></div></div><div class="detail-body"><div class="detail-status">${e(names[x.tier])}：${e((x.unmet.length?[...x.unmet,...x.unknown]:x.unknown.length?x.unknown:x.matched).join('；'))}。</div><section class="detail-section"><h3>怎么去吃这一餐<span class="section-label">高德地图 · 公交 / 地铁</span></h3><p>起点：${e(ORIGIN.name)}<br>终点：${e(r.name)}</p>${route?`<div class="route-summary"><div><b>${e(route.minutes)}<small> 分钟</small></b><span>　单程参考</span></div><span>${e(route.mode||'公交')}</span></div><p class="route-source">来源：高德地图开放平台 · ${e(data.updated_at||data.recorded_at||'')} 查询。含步行、候车与换乘的规划结果，非实时保证。</p>`:'<div class="route-steps"><strong>尚未记录这家店的路线耗时</strong>在高德查看公交、地铁换乘和预计时间。未知路程不会被计入“时间圈内”。</div>'}<div class="route-actions"><a class="primary" href="${e(url||amapSearch(r))}" target="_blank" rel="noopener noreferrer">${url?'高德查看最新路线':'在高德定位餐厅'}</a>${url?'<button class="secondary" id="embedRoute">在此展开高德地图</button>':''}<button class="secondary" data-copy-address="${e(id)}">复制地址</button><button class="secondary" data-share-image="${e(id)}">生成分享图</button></div><div id="mapContainer"></div>${r.coordinate_note?`<p class="route-source">地点提示：${e(r.coordinate_note)}</p>`:''}</section><section class="detail-section"><h3>店铺资料<span class="section-label">${e(r.source_platform)}</span></h3><div class="info-grid"><div class="info-item"><small>营业时间（来源记录）</small><span>${e(r.business_hours||'尚未记录，出发前确认')}</span></div><div class="info-item"><small>直线距离</small><span>${r.distance_m?e(r.distance_m)+' 米':'—'}</span></div><div class="info-item"><small>菜系</small><span>${e(r.category)}</span></div><div class="info-item"><small>电话</small><span>${r.phone?e(r.phone):'高德未收录'}</span></div></div>${r.subratings?`<div class="rating-grid">${Object.entries(r.subratings).map(([k,v])=>`<div><strong>${e(v)}</strong><small>${e(k)}</small></div>`).join('')}</div>`:''}${r.recommended_dishes?.length?`<p style="margin-top:14px">截图推荐菜：${r.recommended_dishes.map(e).join('、')}</p>`:''}</section><section class="detail-section"><h3>信息从哪里来？</h3><p>${e(r.verification_status)}。${r.source_updated_at?'来源更新于'+e(r.source_updated_at)+'；':''}采集日期：${e(r.recorded_at)}。</p>${r.notes?`<p>${e(r.notes)}</p>`:''}<div class="source-list">${sourceLinks(r)}${r.source_files?.length?`<p>用户提供的点评截图：${r.source_files.map(e).join('、')}</p>`:''}${r.amap_id?`<a href="https://www.amap.com/place/${e(r.amap_id)}" target="_blank" rel="noopener noreferrer">高德门店页</a>`:''}</div><p>不同来源分别标注，未将其他平台数据标成大众点评数据。</p><div class="route-actions"><button class="secondary" data-save="${e(id)}">${favorites.has(id)?'取消收藏':'收藏这家店'}</button></div></section></div>`;
  $('#embedRoute')?.addEventListener('click',async()=>{
   const m=$('#mapContainer');if(!m)return;
@@ -85,7 +85,39 @@ $('#tabs').addEventListener('click',ev=>{const b=ev.target.closest('[data-tab]')
 $('#loadMore').addEventListener('click',()=>{limit+=24;render();});$('#showAll').addEventListener('click',()=>{limit=99999;render();});$('#clearSearch').addEventListener('click',()=>{$('#keyword').value='';activeTab='all';render();});
 $('#savedNav').addEventListener('click',()=>{savedOnly=true;activeTab='all';limit=12;render();$('#workspace').scrollIntoView({behavior:'smooth'});});$('#discoverNav').addEventListener('click',()=>{savedOnly=false;activeTab='all';render();});$('#dataInfo').addEventListener('click',dataInfo);
 async function optionalJson(path){try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}}
-try{const response=await fetch('data.json');if(!response.ok)throw new Error('data load');data=await response.json();const [coords,routes]=await Promise.all([optionalJson('coordinates.json'),optionalJson('routes.json')]);restaurants=data.restaurants.map(r=>{const c=coords.coordinates?.[r.id]||coords[r.id],route=routes.routes?.[r.id];return {...r,...(c?{longitude:c.longitude,latitude:c.latitude,coordinate_note:c.match_note}:{}),route:route&&Number.isFinite(route.minutes)?route:null};});updateSaved();budgetTotal();render();}catch{ $('#resultMessage').innerHTML='门店资料暂未加载成功。<button class="text-button" id="retryLoad">重新加载</button>';$('#retryLoad').addEventListener('click',()=>location.reload());}
+function setDataUpdated(){const el=document.getElementById('dataUpdated');if(el&&data)el.textContent='数据更新于 '+(data.updated_at||data.recorded_at||'');}
+async function fetchJson(path){const res=await fetch(path);if(!res.ok)throw new Error('load '+path);return res.json();}
+let pendingDetailId=null;
+function importFavorites(list){let added=0;for(const id of list){if(id&&!favorites.has(id)){favorites.add(id);added++;}}return added;}
+try{
+  const index=await fetchJson('data/index.json');
+  data={...index,restaurants:[]};
+  const first=await fetchJson('data/'+((index.chunks&&index.chunks[0])||'chunk-000.json'));
+  restaurants=first.slice();
+  data.restaurants=restaurants;
+  updateSaved();budgetTotal();
+  const params=new URLSearchParams(location.search);
+  const favParam=params.get('fav');
+  if(favParam){const added=importFavorites(favParam.split(','));if(added){updateSaved();toast(`已导入 ${added} 家收藏`);}}
+  const idParam=params.get('id');
+  if(idParam){pendingDetailId=idParam;const found=restaurants.find(r=>r.id===idParam);if(found){openDetail(idParam);pendingDetailId=null;}}
+  render();setDataUpdated();
+  (async()=>{
+    const seen=new Set(restaurants.map(r=>r.id));
+    for(const name of (index.chunks||[]).slice(1)){
+      try{
+        const arr=await fetchJson('data/'+name);
+        let added=0;
+        for(const r of arr){if(!seen.has(r.id)){seen.add(r.id);restaurants.push(r);added++;}}
+        data.restaurants=restaurants;
+        if(added){render();setDataUpdated();}
+        if(pendingDetailId){const found=restaurants.find(r=>r.id===pendingDetailId);if(found){openDetail(pendingDetailId);pendingDetailId=null;}}
+      }catch(err){console.warn('分片加载失败',name,err);}
+    }
+    if(pendingDetailId){toast('没有找到这家店');pendingDetailId=null;}
+    render();
+  })();
+}catch{ $('#resultMessage').innerHTML='门店资料暂未加载成功…<button class="text-button" id="retryLoad">重新加载</button>';$('#retryLoad').addEventListener('click',()=>location.reload());}
 
 
 /* ---- 移动端筛选抽屉 ---- */
@@ -162,17 +194,28 @@ function loadLeaflet() {
   if (mapState.loaded) return Promise.resolve();
   if (mapState.loading) return mapState.promise;
   mapState.loading = true;
-  mapState.promise = new Promise((resolve, reject) => {
-    const css = document.createElement('link');
-    css.rel = 'stylesheet';
-    css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
-    document.head.appendChild(css);
+  const addCss = (href, id) => new Promise((res) => {
+    const l = document.createElement('link');
+    l.rel = 'stylesheet'; l.href = href; l.id = id;
+    l.onload = res; l.onerror = res;
+    document.head.appendChild(l);
+  });
+  const addJs = (src) => new Promise((res, rej) => {
     const s = document.createElement('script');
-    s.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-    s.onload = () => { mapState.loaded = true; resolve(); };
-    s.onerror = () => { mapState.loading = false; reject(new Error('leaflet')); };
+    s.src = src;
+    s.onload = res; s.onerror = () => rej(new Error('script ' + src));
     document.head.appendChild(s);
   });
+  mapState.promise = (async () => {
+    await Promise.all([
+      addCss('vendor/leaflet/leaflet.css', 'leaflet-css'),
+      addCss('vendor/leaflet-markercluster/MarkerCluster.css', 'mc-css'),
+      addCss('vendor/leaflet-markercluster/MarkerCluster.Default.css', 'mc-default-css'),
+    ]);
+    await addJs('vendor/leaflet/leaflet.js');
+    try { await addJs('vendor/leaflet-markercluster/leaflet.markercluster.js'); } catch {}
+    mapState.loaded = true;
+  })().catch((e) => { mapState.loading = false; throw e; });
   return mapState.promise;
 }
 
@@ -187,7 +230,20 @@ function ensureMap() {
     radius: 10, color: '#145c45', weight: 3, fillColor: '#ffffff', fillOpacity: 1,
   }).addTo(map).bindTooltip(ORIGIN.name, { direction: 'top' });
   mapState.map = map;
-  mapState.layer = window.L.layerGroup().addTo(map);
+  if (window.L.markerClusterGroup) {
+    mapState.layer = window.L.markerClusterGroup({
+      showCoverageOnHover: false,
+      maxClusterRadius: 46,
+      spiderfyOnMaxZoom: true,
+      chunkedLoading: true,
+      iconCreateFunction: (cluster) => window.L.divIcon({
+        html: `<span class="sq-cluster">${cluster.getChildCount()}</span>`,
+        className: 'sq-cluster-wrap', iconSize: [34, 34],
+      }),
+    }).addTo(map);
+  } else {
+    mapState.layer = window.L.layerGroup().addTo(map);
+  }
   return map;
 }
 
@@ -196,20 +252,26 @@ function renderMap() {
   const map = mapState.map;
   mapState.layer.clearLayers();
   const visible = activeTab === 'all' ? allResults : allResults.filter((x) => x.tier === activeTab);
-  const cap = 800;
-  const shown = visible.slice(0, cap);
   const colors = { exact: '#145c45', pending: '#c9a227', relaxed: '#9aa79f' };
-  shown.forEach((x) => {
+  const markers = visible.map((x) => {
     const r = x.restaurant;
-    window.L.circleMarker([r.latitude, r.longitude], {
-      radius: 7, color: colors[x.tier] || '#9aa79f', weight: 2,
-      fillColor: colors[x.tier] || '#9aa79f', fillOpacity: 0.5,
-    })
-      .addTo(mapState.layer)
-      .bindTooltip(`${r.name} · ¥${r.reference_price_cny} · ${r.route ? r.route.minutes + '分钟' : '—'}`)
-      .on('click', () => openDetail(r.id));
+    const color = colors[x.tier] || '#9aa79f';
+    const m = window.L.marker([r.latitude, r.longitude], {
+      icon: window.L.divIcon({
+        className: 'sq-pin',
+        html: `<span style="--c:${color}"></span>`,
+        iconSize: [16, 16], iconAnchor: [8, 8],
+      }),
+      keyboard: true,
+      title: r.name,
+    });
+    m.bindTooltip(`${r.name} · ¥${r.reference_price_cny} · ${r.route ? r.route.minutes + '分钟' : '—'}`);
+    m.on('click', () => openDetail(r.id));
+    return m;
   });
-  const pts = shown.map((x) => [x.restaurant.latitude, x.restaurant.longitude]);
+  if (mapState.layer.addLayers) mapState.layer.addLayers(markers);
+  else markers.forEach((m) => m.addTo(mapState.layer));
+  const pts = visible.map((x) => [x.restaurant.latitude, x.restaurant.longitude]);
   if (pts.length && pts.length <= 250) {
     map.fitBounds(pts, { padding: [28, 28], maxZoom: 16 });
   } else {
@@ -218,10 +280,8 @@ function renderMap() {
   map.invalidateSize();
   const note = document.getElementById('mapNote');
   if (note) {
-    const legend = '<span style="color:#145c45">●</span> 条件匹配　<span style="color:#c9a227">●</span> 待确认　<span style="color:#9aa79f">●</span> 需放宽';
-    note.innerHTML = (visible.length > shown.length
-      ? `地图显示前 ${shown.length} 家（当前筛出 ${visible.length} 家）`
-      : `地图显示 ${shown.length} 家`) + '　' + legend;
+    const legend = '<span style="color:#145c45">●</span> 条件匹配　<span style="color:#c9a227">●</span> 待确认　<span style="color:#9aa79f">●</span> 需放宽　· 放大地图可展开聚合点';
+    note.innerHTML = `地图显示 ${visible.length} 家` + '　' + legend;
   }
 }
 
@@ -273,7 +333,7 @@ function setViewMode(mode) {
 
 
 /* ---- 分享卡片（Canvas 绘制，无外部依赖） ---- */
-const SHARE_FONT = '"Noto Sans SC","Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif';
+const SHARE_FONT = '-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif';
 
 function roundRect(g, x, y, w, h, r) {
   g.beginPath();
@@ -482,3 +542,42 @@ document.addEventListener('click', async (ev) => {
     }
   }
 });
+
+
+/* ---- 收藏链接分享 ---- */
+(() => {
+  const btn = document.querySelector('#shareSaved');
+  if (!btn) return;
+  btn.addEventListener('click', async () => {
+    if (!favorites.size) { toast('还没有收藏的店'); return; }
+    const u = new URL(location.href);
+    u.searchParams.set('fav', [...favorites].join(','));
+    u.searchParams.delete('id');
+    const link = u.toString();
+    try { await navigator.clipboard.writeText(link); toast(`已复制收藏链接（${favorites.size} 家）`); }
+    catch { prompt('复制这个链接分享给朋友', link); }
+  });
+})();
+
+/* ---- Service Worker（离线可用） ---- */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+
+
+/* ---- 关闭详情时清掉地址栏 id ---- */
+(() => {
+  const d = document.getElementById('detailDialog');
+  if (!d) return;
+  d.addEventListener('close', () => {
+    try {
+      const u = new URL(location.href);
+      if (u.searchParams.has('id')) {
+        u.searchParams.delete('id');
+        history.replaceState(null, '', u.pathname + u.search);
+      }
+    } catch {}
+  });
+})();
