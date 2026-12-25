@@ -86,7 +86,7 @@ $('#loadMore').addEventListener('click',()=>{limit+=24;render();});$('#showAll')
 $('#savedNav').addEventListener('click',()=>{savedOnly=true;activeTab='all';limit=12;render();$('#workspace').scrollIntoView({behavior:'smooth'});});$('#discoverNav').addEventListener('click',()=>{savedOnly=false;activeTab='all';render();});$('#dataInfo').addEventListener('click',dataInfo);
 async function optionalJson(path){try{const r=await fetch(path);return r.ok?await r.json():{};}catch{return {};}}
 function setDataUpdated(){const el=document.getElementById('dataUpdated');if(el&&data)el.textContent='数据更新于 '+(data.updated_at||data.recorded_at||'');}
-async function fetchJson(path){const res=await fetch(path);if(!res.ok)throw new Error('load '+path);return res.json();}
+async function fetchJson(path){if(window.__SHIQUAN_DATA__){const key=path.replace(/^data\//,'');if(Object.prototype.hasOwnProperty.call(window.__SHIQUAN_DATA__,key))return window.__SHIQUAN_DATA__[key];}const res=await fetch(path);if(!res.ok)throw new Error('load '+path);return res.json();}
 let pendingDetailId=null;
 function importFavorites(list){let added=0;for(const id of list){if(id&&!favorites.has(id)){favorites.add(id);added++;}}return added;}
 try{
@@ -191,6 +191,7 @@ const MAP_TILE = 'https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1
 const mapState = { loaded: false, loading: false, promise: null, map: null, layer: null, visible: false };
 
 function loadLeaflet() {
+  if (window.L && window.L.markerClusterGroup) { mapState.loaded = true; return Promise.resolve(); }
   if (mapState.loaded) return Promise.resolve();
   if (mapState.loading) return mapState.promise;
   mapState.loading = true;
@@ -562,7 +563,7 @@ document.addEventListener('click', async (ev) => {
 })();
 
 /* ---- Service Worker（离线可用） ---- */
-if ('serviceWorker' in navigator) {
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   });

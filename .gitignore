@@ -12,3 +12,7 @@ work/amap-key.txt
 *.bak.json
 Thumbs.db
 .DS_Store
+
+# 作业提交包（本地生成）
+提交/
+*.zip
